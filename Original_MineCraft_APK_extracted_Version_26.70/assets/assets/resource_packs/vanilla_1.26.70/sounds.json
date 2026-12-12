@@ -1,0 +1,2358 @@
+{
+  "interactive_sounds": {
+    "block_sounds": {
+      "chiseled_soulshale": {
+          "volume": 1.0,
+          "pitch": 1.0,
+          "events": {
+            "step": {
+              "sound": "block.chiseled_soulshale.step",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "fall": {
+              "sound": "block.chiseled_soulshale.fall",
+              "volume": 0.5,
+              "pitch": 0.75
+            },
+            "jump": {
+              "sound": "block.chiseled_soulshale.jump",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "land": {
+              "sound": "block.chiseled_soulshale.land",
+              "volume": 0.15,
+              "pitch": 1.0
+            }
+          }
+        },
+      "packed_ice": {
+          "volume": 1.0,
+          "pitch": 1.0,
+          "events": {
+            "step": {
+              "sound": "block.packed_ice.step",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "fall": {
+              "sound": "block.packed_ice.fall",
+              "volume": 0.5,
+              "pitch": 0.75
+            },
+            "jump": {
+              "sound": "block.packed_ice.jump",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "land": {
+              "sound": "block.packed_ice.land",
+              "volume": 0.15,
+              "pitch": 1.0
+            }
+          }
+        },
+      "blue_ice": {
+          "volume": 1.0,
+          "pitch": 1.0,
+          "events": {
+            "step": {
+              "sound": "block.blue_ice.step",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "fall": {
+              "sound": "block.blue_ice.fall",
+              "volume": 0.5,
+              "pitch": 0.75
+            },
+            "jump": {
+              "sound": "block.blue_ice.jump",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "land": {
+              "sound": "block.blue_ice.land",
+              "volume": 0.15,
+              "pitch": 1.0
+            }
+          }
+        },
+      "frosted_ice": {
+         "volume": 1.0,
+         "pitch": 1.0,
+         "events": {
+            "step": {
+              "sound": "block.frosted_ice.step",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "fall": {
+              "sound": "block.frosted_ice.fall",
+              "volume": 0.5,
+              "pitch": 0.75
+            },
+            "jump": {
+              "sound": "block.frosted_ice.jump",
+              "volume": 0.15,
+              "pitch": 1.0
+            },
+            "land": {
+              "sound": "block.frosted_ice.land",
+              "volume": 0.15,
+              "pitch": 1.0
+            }
+          }
+        },
+      "shelf_mushroom": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.shelf_mushroom.step",
+            "volume": 0.3,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.shelf_mushroom.fall",
+            "volume": 1.0,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.shelf_mushroom.jump",
+            "volume": 0.4,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.shelf_mushroom.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          }
+        }
+      },
+      "poplar_leaves": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.poplar_leaves.step",
+            "volume": 0.3,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.poplar_leaves.fall",
+            "volume": 1.0,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.poplar_leaves.jump",
+            "volume": 0.4,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.poplar_leaves.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          }
+        }
+      },
+      "straw_bed": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.straw_bed.step",
+            "volume": 0.3,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.straw_bed.fall",
+            "volume": 1.0,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.straw_bed.jump",
+            "volume": 0.4,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.straw_bed.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          }
+        }
+      },
+      "ice": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.ice.step",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.ice.fall",
+            "volume": 0.5,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.ice.jump",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.ice.land",
+            "volume": 0.15,
+            "pitch": 1.0
+          }
+        }
+      },
+      "ice_crystal": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.ice_crystal.step",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.ice_crystal.fall",
+            "volume": 0.5,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.ice_crystal.jump",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.ice_crystal.land",
+            "volume": 0.15,
+            "pitch": 1.0
+          }
+        }
+      },
+      "icicle": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.icicle.step",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.icicle.fall",
+            "volume": 0.5,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.icicle.jump",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.icicle.land",
+            "volume": 0.15,
+            "pitch": 1.0
+          }
+        }
+      },
+      "brittle_ice": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.brittle_ice.step",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.brittle_ice.fall",
+            "volume": 0.5,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.brittle_ice.jump",
+            "volume": 0.15,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.brittle_ice.land",
+            "volume": 0.15,
+            "pitch": 1.0
+          }
+        }
+      },
+      "amethyst_block": {
+        "events": {
+          "jump": {
+            "sound": "jump.amethyst_block",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.amethyst_block",
+            "volume": 0.26
+          }
+        }
+      },
+      "amethyst_cluster": {
+        "events": {
+          "jump": {
+            "sound": "jump.amethyst_cluster",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.amethyst_cluster",
+            "volume": 1.0
+          }
+        }
+      },
+      "ancient_debris": {
+        "events": {
+          "jump": {
+            "sound": "jump.ancient_debris",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.ancient_debris",
+            "volume": 0.14
+          }
+        }
+      },
+      "anvil": {
+        "events": {
+          "jump": {
+            "sound": "jump.anvil",
+            "volume": 0.12
+          }
+        }
+      },
+      "azalea": {
+        "events": {
+          "jump": {
+            "sound": "jump.azalea",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.azalea",
+            "volume": 0.14
+          }
+        }
+      },
+      "azalea_leaves": {
+        "events": {
+          "jump": {
+            "sound": "jump.azalea_leaves",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.azalea_leaves",
+            "volume": 0.22
+          }
+        }
+      },
+      "bamboo": {
+        "events": {
+          "jump": {
+            "sound": "jump.wood",
+            "volume": 0.15
+          },
+          "land": {
+            "sound": "block.bamboo.land",
+            "volume": 0.2
+          }
+        }
+      },
+      "bamboo_wood": {
+        "events": {
+          "jump": {
+            "sound": "jump.bamboo_wood",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.bamboo_wood",
+            "volume": 0.18
+          }
+        }
+      },
+      "basalt": {
+        "events": {
+          "jump": {
+            "sound": "jump.basalt",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.basalt",
+            "volume": 0.14
+          }
+        }
+      },
+      "big_dripleaf": {
+        "events": {
+          "jump": {
+            "sound": "jump.big_dripleaf",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.big_dripleaf",
+            "volume": 0.14
+          }
+        }
+      },
+      "bone_block": {
+        "events": {
+          "jump": {
+            "sound": "jump.bone_block",
+            "volume": 0.15
+          },
+          "land": {
+            "sound": "land.bone_block",
+            "volume": 0.18
+          }
+        }
+      },
+      "calcite": {
+        "events": {
+          "jump": {
+            "sound": "jump.calcite",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.calcite",
+            "volume": 1.0
+          }
+        }
+      },
+      "candle": {
+        "events": {
+          "jump": {
+            "sound": "jump.candle",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.candle",
+            "volume": 1.0
+          }
+        }
+      },
+      "cave_vines": {
+        "events": {
+          "jump": {
+            "sound": "jump.cave_vines",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.cave_vines",
+            "volume": 0.22
+          }
+        }
+      },
+      "chain": {
+        "events": {
+          "jump": {
+            "sound": "jump.chain",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.chain",
+            "volume": 0.22
+          }
+        }
+      },
+      "cherry_leaves": {
+        "events": {
+          "jump": {
+            "sound": "jump.cherry_leaves",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.cherry_leaves",
+            "volume": 0.18
+          }
+        }
+      },
+      "cherry_wood": {
+        "events": {
+          "jump": {
+            "sound": "jump.cherry_wood",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.cherry_wood",
+            "volume": 0.18
+          }
+        }
+      },
+      "chiseled_bookshelf": {
+        "events": {
+          "jump": {
+            "sound": "jump.chiseled_bookshelf",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.chiseled_bookshelf",
+            "volume": 0.18
+          }
+        }
+      },
+      "cinnabar": {
+        "events": {
+          "jump": {
+            "pitch": 1.0,
+            "sound": "block.cinnabar.jump",
+            "volume": 0.4
+          },
+          "land": {
+            "pitch": 1.0,
+            "sound": "block.cinnabar.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "cloth": {
+        "events": {
+          "jump": {
+            "sound": "jump.cloth",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.cloth",
+            "volume": 0.18
+          }
+        }
+      },
+      "copper": {
+        "events": {
+          "jump": {
+            "sound": "jump.copper",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.copper",
+            "volume": 0.22
+          }
+        }
+      },
+      "copper_bulb": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.copper_bulb",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.copper_bulb"
+          }
+        }
+      },
+      "copper_grate": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.copper_grate",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.copper_grate"
+          }
+        }
+      },
+      "coral": {
+        "events": {
+          "land": {
+            "sound": "land.coral",
+            "volume": 0.14
+          }
+        }
+      },
+      "creaking_heart": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "block.creaking_heart.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "block.creaking_heart.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "decorated_pot": {
+        "events": {
+          "jump": {
+            "sound": "jump.decorated_pot"
+          },
+          "land": {
+            "sound": "land.decorated_pot"
+          }
+        }
+      },
+      "deepslate": {
+        "events": {
+          "jump": {
+            "sound": "jump.deepslate",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.deepslate",
+            "volume": 0.22
+          }
+        }
+      },
+      "deepslate_bricks": {
+        "events": {
+          "jump": {
+            "sound": "jump.deepslate_bricks",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.deepslate_bricks",
+            "volume": 0.22
+          }
+        }
+      },
+      "dirt_with_roots": {
+        "events": {
+          "jump": {
+            "sound": "jump.hanging_roots",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.hanging_roots",
+            "volume": 0.14
+          }
+        }
+      },
+      "dried_ghast": {
+        "events": {
+          "jump": {
+            "pitch": 1.2,
+            "sound": "block.dried_ghast.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "pitch": 1.0,
+            "sound": "block.dried_ghast.land",
+            "volume": 1.0
+          }
+        }
+      },
+      "dripstone_block": {
+        "events": {
+          "jump": {
+            "sound": "jump.dripstone_block",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.dripstone_block",
+            "volume": 0.14
+          }
+        }
+      },
+      "frog_spawn": {
+        "events": {
+          "jump": {
+            "sound": "jump.frog_spawn",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.frog_spawn",
+            "volume": 0.14
+          }
+        }
+      },
+      "froglight": {
+        "events": {
+          "jump": {
+            "sound": "jump.froglight",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.froglight",
+            "volume": 0.14
+          }
+        }
+      },
+      "glass": {
+        "events": {
+          "jump": {
+            "sound": "jump.stone",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.stone",
+            "volume": 0.22
+          }
+        }
+      },
+      "glow_lichen": {
+        "events": {
+          "jump": {
+            "sound": "jump.grass",
+            "volume": 0.11
+          },
+          "land": {
+            "sound": "land.grass",
+            "volume": 0.21
+          }
+        }
+      },
+      "grass": {
+        "events": {
+          "jump": {
+            "sound": "jump.grass",
+            "volume": 0.11
+          },
+          "land": {
+            "sound": "land.grass",
+            "volume": 0.21
+          }
+        }
+      },
+      "gravel": {
+        "events": {
+          "jump": {
+            "sound": "jump.gravel",
+            "volume": 0.1
+          },
+          "land": {
+            "sound": "land.gravel",
+            "volume": 0.17
+          }
+        }
+      },
+      "hanging_roots": {
+        "events": {
+          "jump": {
+            "sound": "jump.hanging_roots",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.hanging_roots",
+            "volume": 0.14
+          }
+        }
+      },
+      "heavy_core": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.heavy_core",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.heavy_core"
+          }
+        }
+      },
+      "honey_block": {
+        "events": {
+          "jump": {
+            "sound": "jump.honey_block",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.honey_block",
+            "volume": 0.14
+          }
+        }
+      },
+      "iron": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.iron",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.iron",
+            "volume": 0.4
+          }
+        }
+      },
+      "lantern": {
+        "events": {
+          "land": {
+            "sound": "block.lantern.land",
+            "volume": 0.2
+          }
+        }
+      },
+      "large_amethyst_bud": {
+        "events": {
+          "jump": {
+            "sound": "jump.large_amethyst_bud",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.large_amethyst_bud",
+            "volume": 1.0
+          }
+        }
+      },
+      "leaf_litter": {
+        "events": {
+          "jump": {
+            "sound": "block.leaf_litter.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "block.leaf_litter.land",
+            "volume": 0.22
+          }
+        }
+      },
+      "lodestone": {
+        "events": {
+          "jump": {
+            "sound": "jump.stone",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.stone",
+            "volume": 0.22
+          }
+        }
+      },
+      "mangrove_roots": {
+        "events": {
+          "jump": {
+            "sound": "block.mangrove_roots.jump",
+            "volume": 0.1
+          },
+          "land": {
+            "sound": "block.mangrove_roots.land",
+            "volume": 0.1
+          }
+        }
+      },
+      "medium_amethyst_bud": {
+        "events": {
+          "jump": {
+            "sound": "jump.medium_amethyst_bud",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.medium_amethyst_bud",
+            "volume": 1.0
+          }
+        }
+      },
+      "metal": {
+        "events": {
+          "jump": {
+            "sound": "jump.stone",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.stone",
+            "volume": 0.22
+          }
+        }
+      },
+      "mob_spawner": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "block.mob_spawner.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "block.mob_spawner.land"
+          }
+        }
+      },
+      "moss_block": {
+        "events": {
+          "jump": {
+            "sound": "jump.moss"
+          },
+          "land": {
+            "sound": "land.moss",
+            "volume": 0.5
+          }
+        }
+      },
+      "moss_carpet": {
+        "events": {
+          "jump": {
+            "sound": "jump.moss"
+          },
+          "land": {
+            "sound": "land.moss",
+            "volume": 0.5
+          }
+        }
+      },
+      "mud": {
+        "events": {
+          "jump": {
+            "sound": "block.mud.jump",
+            "volume": 0.1
+          },
+          "land": {
+            "sound": "block.mud.land",
+            "volume": 0.1
+          }
+        }
+      },
+      "mud_bricks": {
+        "events": {
+          "jump": {
+            "sound": "block.mud_bricks.jump",
+            "volume": 0.05
+          },
+          "land": {
+            "sound": "block.mud_bricks.land",
+            "volume": 0.05
+          }
+        }
+      },
+      "muddy_mangrove_roots": {
+        "events": {
+          "jump": {
+            "sound": "block.muddy_mangrove_roots.jump",
+            "volume": 0.05
+          },
+          "land": {
+            "sound": "block.muddy_mangrove_roots.land",
+            "volume": 0.05
+          }
+        }
+      },
+      "nether_brick": {
+        "events": {
+          "jump": {
+            "sound": "jump.bone_block",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.nether_brick",
+            "volume": 0.14
+          }
+        }
+      },
+      "nether_gold_ore": {
+        "events": {
+          "jump": {
+            "sound": "jump.nether_gold_ore",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.nether_gold_ore",
+            "volume": 0.14
+          }
+        }
+      },
+      "nether_sprouts": {
+        "events": {
+          "jump": {
+            "sound": "jump.netherrack",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.nether_sprouts",
+            "volume": 0.14
+          }
+        }
+      },
+      "nether_wood": {
+        "events": {
+          "jump": {
+            "sound": "jump.nether_wood",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.nether_wood",
+            "volume": 0.18
+          }
+        }
+      },
+      "netherite": {
+        "events": {
+          "jump": {
+            "sound": "jump.netherite",
+            "volume": 0.14
+          },
+          "land": {
+            "sound": "land.netherite",
+            "volume": 0.16
+          }
+        }
+      },
+      "netherrack": {
+        "events": {
+          "jump": {
+            "sound": "jump.netherrack",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.netherrack",
+            "volume": 0.14
+          }
+        }
+      },
+      "normal": {
+        "events": {
+          "jump": {
+            "sound": "jump.stone",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.stone",
+            "volume": 0.22
+          }
+        }
+      },
+      "nylium": {
+        "events": {
+          "jump": {
+            "sound": "jump.nylium",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.nylium",
+            "volume": 0.14
+          }
+        }
+      },
+      "packed_mud": {
+        "events": {
+          "jump": {
+            "sound": "block.packed_mud.jump",
+            "volume": 0.05
+          },
+          "land": {
+            "sound": "block.packed_mud.land",
+            "volume": 0.05
+          }
+        }
+      },
+      "pink_petals": {
+        "events": {
+          "jump": {
+            "sound": "jump.pink_petals",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.pink_petals",
+            "volume": 0.18
+          }
+        }
+      },
+      "pointed_dripstone": {
+        "events": {
+          "jump": {
+            "sound": "jump.pointed_dripstone",
+            "volume": 0.12
+          }
+        }
+      },
+      "polished_tuff": {
+        "events": {
+          "jump": {
+            "pitch": 1.2,
+            "sound": "block.polished_tuff.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "pitch": 1.2,
+            "sound": "block.polished_tuff.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "potent_sulfur": {
+        "events": {
+          "jump": {
+            "pitch": 1.0,
+            "sound": "block.potent_sulfur.jump",
+            "volume": 0.4
+          },
+          "land": {
+            "pitch": 1.0,
+            "sound": "block.potent_sulfur.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "powder_snow": {
+        "events": {
+          "jump": {
+            "sound": "jump.powder_snow",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.powder_snow",
+            "volume": 0.22
+          }
+        }
+      },
+      "resin": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "block.resin.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "block.resin.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "resin_brick": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "block.resin_brick.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "block.resin_brick.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "roots": {
+        "events": {
+          "jump": {
+            "sound": "jump.roots",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.roots",
+            "volume": 0.14
+          }
+        }
+      },
+      "sand": {
+        "events": {
+          "jump": {
+            "sound": "jump.sand",
+            "volume": 0.05
+          },
+          "land": {
+            "sound": "land.sand",
+            "volume": 0.14
+          }
+        }
+      },
+      "scaffolding": {
+        "events": {
+          "jump": {
+            "sound": "jump.wood",
+            "volume": 0.15
+          },
+          "land": {
+            "sound": "block.scaffolding.land",
+            "volume": 0.2
+          }
+        }
+      },
+      "sculk": {
+        "events": {
+          "jump": {
+            "sound": "jump.sculk",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.sculk",
+            "volume": 0.14
+          }
+        }
+      },
+      "sculk_catalyst": {
+        "events": {
+          "jump": {
+            "sound": "jump.sculk_catalyst",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.sculk_catalyst",
+            "volume": 0.14
+          }
+        }
+      },
+      "sculk_sensor": {
+        "events": {
+          "jump": {
+            "sound": "jump.sculk_sensor",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.sculk_sensor",
+            "volume": 0.14
+          }
+        }
+      },
+      "sculk_shrieker": {
+        "events": {
+          "jump": {
+            "sound": "jump.sculk_shrieker",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.sculk_shrieker",
+            "volume": 0.14
+          }
+        }
+      },
+      "sculk_vein": {
+        "events": {
+          "jump": {
+            "sound": "jump.sculk_vein",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.sculk_vein",
+            "volume": 0.14
+          }
+        }
+      },
+      "shroomlight": {
+        "events": {
+          "jump": {
+            "sound": "jump.shroomlight",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.shroomlight",
+            "volume": 0.14
+          }
+        }
+      },
+      "slime": {
+        "events": {
+          "jump": {
+            "sound": "jump.slime",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.slime",
+            "volume": 0.22
+          }
+        }
+      },
+      "small_amethyst_bud": {
+        "events": {
+          "jump": {
+            "sound": "jump.small_amethyst_bud",
+            "volume": 1.0
+          },
+          "land": {
+            "sound": "land.small_amethyst_bud",
+            "volume": 1.0
+          }
+        }
+      },
+      "snow": {
+        "events": {
+          "jump": {
+            "sound": "jump.snow",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.snow",
+            "volume": 0.22
+          }
+        }
+      },
+      "soul_sand": {
+        "events": {
+          "jump": {
+            "sound": "jump.soul_sand",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.soul_sand",
+            "volume": 0.14
+          }
+        }
+      },
+      "soul_soil": {
+        "events": {
+          "jump": {
+            "sound": "jump.soul_soil",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.soul_soil",
+            "volume": 0.14
+          }
+        }
+      },
+      "sponge": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.sponge",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.sponge",
+            "volume": 0.4
+          }
+        }
+      },
+      "spore_blossom": {
+        "events": {
+          "jump": {
+            "sound": "jump.spore_blossom",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.spore_blossom",
+            "volume": 0.14
+          }
+        }
+      },
+      "stem": {
+        "events": {
+          "jump": {
+            "sound": "jump.stem",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.stem",
+            "volume": 0.14
+          }
+        }
+      },
+      "stone": {
+        "events": {
+          "jump": {
+            "sound": "jump.stone",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.stone",
+            "volume": 0.22
+          }
+        }
+      },
+      "sulfur": {
+        "events": {
+          "jump": {
+            "pitch": 1.0,
+            "sound": "block.sulfur.jump",
+            "volume": 0.4
+          },
+          "land": {
+            "pitch": 1.0,
+            "sound": "block.sulfur.land",
+            "volume": 0.4
+          }
+        }
+      },
+      "sulfur_spike": {
+        "events": {
+          "jump": {
+            "pitch": 1.0,
+            "sound": "block.sulfur_spike.jump",
+            "volume": 0.4
+          }
+        }
+      },
+      "suspicious_gravel": {
+        "events": {
+          "jump": {
+            "sound": "jump.suspicious_gravel",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.suspicious_gravel",
+            "volume": 0.18
+          }
+        }
+      },
+      "suspicious_sand": {
+        "events": {
+          "jump": {
+            "sound": "jump.suspicious_sand",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.suspicious_sand",
+            "volume": 0.18
+          }
+        }
+      },
+      "trial_spawner": {
+        "events": {
+          "jump": {
+            "sound": "trial_spawner.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "trial_spawner.land",
+            "volume": 0.2
+          }
+        }
+      },
+      "turtle_egg": {
+        "events": {
+          "jump": {
+            "sound": "jump.stone",
+            "volume": 0.15
+          }
+        }
+      },
+      "vault": {
+        "events": {
+          "jump": {
+            "sound": "vault.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "vault.land",
+            "volume": 0.2
+          }
+        }
+      },
+      "vines": {
+        "events": {
+          "jump": {
+            "sound": "jump.vines",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.vines",
+            "volume": 0.22
+          }
+        }
+      },
+      "web": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.web",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.web"
+          }
+        }
+      },
+      "weeping_vines": {
+        "events": {
+          "jump": {
+            "sound": "block.weeping_vines.jump",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "block.weeping_vines.land",
+            "volume": 0.22
+          }
+        }
+      },
+      "wet_sponge": {
+        "events": {
+          "jump": {
+            "pitch": 1.1,
+            "sound": "jump.wet_sponge",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.wet_sponge",
+            "volume": 0.4
+          }
+        }
+      },
+      "wood": {
+        "events": {
+          "jump": {
+            "sound": "jump.wood",
+            "volume": 0.12
+          },
+          "land": {
+            "sound": "land.wood",
+            "volume": 0.18
+          }
+        }
+      }
+    }
+  },
+  "block_sounds":{
+    "dispenser": {
+      "base": "normal",
+      "events": {
+        "block.click": {
+          "sound": "block.dispenser.click",
+          "volume": 1.0,
+          "pitch": 1.0
+        },
+        "block.click.fail": {
+          "sound": "block.dispenser.fail",
+          "volume": 1.0,
+          "pitch": 1.2
+        }
+      }
+    },
+    "tripwire_hook": {
+      "base": "normal",
+      "events": {
+        "power.on": {
+          "sound": "block.tripwire.click",
+          "volume": 0.4,
+          "pitch": 0.6
+        },
+        "power.off": {
+          "sound": "block.tripwire.click",
+          "volume": 0.4,
+          "pitch": 0.5
+        }
+      }
+    },
+    "chiseled_soulshale": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "break": {
+          "sound": "block.chiseled_soulshale.break",
+          "volume": 0.8,
+          "pitch": 1.0
+        },
+        "place": {
+          "sound": "block.chiseled_soulshale.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.chiseled_soulshale.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "ice": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "ambient": "block.ice.ambient",
+        "break": {
+          "sound": "block.ice.break",
+          "volume": 0.8,
+          "pitch": 1.0
+        },
+        "place": {
+          "sound": "block.ice.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.ice.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "ice_crystal": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "ambient": "block.ice_crystal.ambient",
+        "break": {
+          "sound": "block.ice_crystal.break",
+          "volume": 0.8,
+          "pitch": 1.0
+        },
+        "place": {
+          "sound": "block.ice_crystal.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.ice_crystal.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "icicle": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "break": {
+          "sound": "block.icicle.break",
+          "volume": 0.8,
+          "pitch": 1.0
+        },
+        "place": {
+          "sound": "block.icicle.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.icicle.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "brittle_ice": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "break": {
+          "sound": "block.brittle_ice.break",
+          "volume": 0.8,
+          "pitch": 1.0
+        },
+        "place": {
+          "sound": "block.brittle_ice.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.brittle_ice.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        },
+        "crack": {
+          "sound": "block.brittle_ice.crack",
+          "volume": 0.3,
+          "pitch": 1.0
+        }
+      }
+    },
+    "packed_ice": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "break": {
+          "sound": "block.packed_ice.break",
+          "volume": 0.8,
+          "pitch": 1.0
+          },
+        "place": {
+          "sound": "block.packed_ice.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.packed_ice.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "blue_ice": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "break": {
+          "sound": "block.blue_ice.break",
+          "volume": 0.8,
+          "pitch": 1.0
+          },
+        "place": {
+          "sound": "block.blue_ice.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.blue_ice.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "frosted_ice": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "break": {
+          "sound": "block.frosted_ice.break",
+          "volume": 0.8,
+          "pitch": 1.0
+          },
+        "place": {
+          "sound": "block.frosted_ice.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.frosted_ice.hit",
+          "pitch": 0.5,
+          "volume": 0.25
+        }
+      }
+    },
+    "suspicious_sand": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "brush_completed": {
+          "sound": "brush_completed.suspicious_sand",
+          "volume": 1.0,
+          "pitch": [ 0.8, 1.0 ]
+        }
+      }
+    },
+    "cherry_wood_hanging_sign": {
+      "events": {
+        "hit": {
+          "sound": "block.cherry_wood_hanging_sign.hit",
+          "volume": 0.7,
+          "pitch": 0.5
+        }
+      }
+    },
+    "hanging_sign": {
+      "events": {
+        "hit": {
+          "sound": "block.hanging_sign.hit",
+          "volume": 0.7,
+          "pitch": 0.5
+        }
+      }
+    },
+    "bamboo_wood_hanging_sign": {
+      "events": {
+        "hit": {
+          "sound": "block.bamboo_wood_hanging_sign.hit",
+          "volume": 0.7,
+          "pitch": 0.5
+        }
+      }
+    },
+    "nether_wood_hanging_sign": {
+      "events": {
+        "hit": {
+          "sound": "block.nether_wood_hanging_sign.hit",
+          "volume": 0.7,
+          "pitch": 0.5
+        }
+      }
+    },
+    "tuff": {
+      "events": {
+        "hit": {
+          "sound": "block.tuff.hit",
+          "volume": 0.3,
+          "pitch": 0.5
+        },
+        "break": {
+          "sound": "block.tuff.break",
+          "volume": 1.0,
+          "pitch": 0.8
+        }
+      }
+    },
+    "tuff_bricks": {
+      "events": {
+        "hit": {
+          "sound": "block.tuff_bricks.hit",
+          "volume": 0.3,
+          "pitch": 0.5
+        },
+        "break": {
+          "sound": "block.tuff_bricks.break",
+          "volume": 1.0,
+          "pitch": 0.8
+        }
+      }
+    },
+    "polished_tuff": {
+      "events": {
+        "hit": {
+          "sound": "block.polished_tuff.hit",
+          "volume": 0.3,
+          "pitch": 0.5
+        },
+        "break": {
+          "sound": "block.polished_tuff.break",
+          "volume": 1.0,
+          "pitch": 0.8
+        }
+      }
+    }
+  },
+  "entity_sounds": {
+    "entities": {
+      "snowball": {
+        "events": {
+          "throw": {
+            "sound": "entity.snowball.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "egg": {
+        "events": {
+          "throw": {
+            "sound": "entity.egg.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "ender_pearl": {
+        "events": {
+          "throw": {
+            "sound": "entity.ender_pearl.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "eye_of_ender_signal": {
+        "events": {
+          "throw": {
+            "sound": "entity.ender_eye.launch",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "fishing_hook": {
+        "events": {
+          "throw": {
+            "sound": "entity.fishing_bobber.throw",
+            "volume": 0.5,
+            "pitch": [0.33, 0.5]
+          }
+        }
+      },
+      "creeper": {
+        "events": {
+          "fuse": {
+            "sound": "mob.creeper.fuse",
+            "volume": 1.0,
+            "pitch": 0.5
+          }
+        }
+      },
+      "cod": {
+        "events": {
+          "death": {
+            "sound": "mob.cod.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.cod.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.cod.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.cod.hurt",
+            "volume": 1.0
+          }
+        }
+      },
+      "elder_guardian": {
+        "events": {
+          "death": {
+            "sound": "mob.elderguardian.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.elderguardian.hit",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.elderguardian.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "salmon": {
+        "events": {
+          "death": {
+            "sound": "mob.salmon.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.salmon.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.salmon.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.salmon.hurt",
+            "volume": 1.0
+          }
+        }
+      },
+      "tropicalfish": {
+        "events": {
+          "death": {
+            "sound": "mob.tropical_fish.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.tropical_fish.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.tropical_fish.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.tropical_fish.hurt",
+            "volume": 1.0
+          }
+        }
+      },
+      "tadpole": {
+        "events": {
+          "death": {
+            "sound": "mob.tadpole.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.tadpole.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.tadpole.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.tadpole.hurt",
+            "volume": 1.0
+          }
+        }
+      },
+      "pufferfish": {
+        "events": {
+          "death": {
+            "sound": "mob.puffer_fish.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.puffer_fish.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.puffer_fish.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.puffer_fish.hurt",
+            "volume": 1.0
+          }
+        }
+      },
+      "donkey": {
+        "events": {
+          "jump": {
+            "sound": "mob.horse.donkey.jump",
+            "volume": 1.0,
+            "pitch": 1.0
+         }
+        }
+      },
+      "mule": {
+        "events": {
+          "ambient": {
+            "sound": "mob.horse.mule.idle",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "death": {
+            "sound": "mob.horse.mule.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.horse.mule.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "jump": {
+            "sound": "mob.horse.mule.jump",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "mad": {
+            "sound": "mob.horse.mule.angry",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "parrot": {
+        "events": {
+          "imitate.frostbite": {
+            "sound": "mob.imitate.frostbite",
+            "volume": 0.4,
+            "pitch": 1.8
+          }
+        }
+      },
+      "ice_ball": {
+        "events": {
+          "throw": {
+            "sound": "entity.ice_ball.throw",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "entity.ice_ball.break",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "drowned": {
+        "events": {
+          "convert_to_zombie": {
+            "sound": "mob.drowned.converted_to_zombie",
+            "volume": 1.0,
+            "pitch": [ 0.8, 1.2 ]
+          },
+          "block.turtle_egg.attack": "mob.zombie.destroy_egg"
+        }
+      },
+      "frostbite": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "ambient": "mob.frostbite.ambient",
+          "convert_to_zombie": {
+            "sound": "mob.frostbite.converted_to_zombie",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": "mob.frostbite.hurt",
+          "death": "mob.frostbite.death",
+          "shoot": "mob.frostbite.shoot",
+          "step": {
+            "sound": "mob.frostbite.step",
+            "volume": 0.45,
+            "pitch": 1.0
+          },
+          "block.turtle_egg.attack": "mob.zombie.destroy_egg"
+        }
+      },
+      "xp_bottle": {
+        "events": {
+          "land": {
+            "sound": "entity.splash_potion.break",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "lingering_potion": {
+        "events": {
+          "land": {
+            "sound": "entity.splash_potion.break",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "eye_of_ender_signal": {
+        "events": {
+          "throw": {
+            "sound": "entity.ender_eye.launch",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          },
+          "death": {
+            "sound": "entity.ender_eye.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "wind_charge_projectile": {
+        "events": {
+          "throw": {
+            "sound": "entity.wind_charge.throw",
+            "volume": 0.5,
+            "pitch": [0.333, 0.5]
+          }
+        }
+      },
+      "enderman": {
+        "events": {
+          "teleport": {
+            "sound": "mob.enderman.portal",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "pig": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "variants": {
+          "key": "query.is_baby ? 'baby' : query.property('minecraft:sound_variant')",
+          "map": {
+            "default": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "hurt": "mob.pig.hurt"
+              }
+            },
+            "mini": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "hurt": "mob.mini_pig.hurt",
+                "death": "mob.mini_pig.death",
+                "eat": "mob.mini_pig.eat"
+              }
+            },
+            "big": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "hurt": "mob.big_pig.hurt",
+                "death": "mob.big_pig.death",
+                "eat": "mob.big_pig.eat"
+              }
+            }
+          }
+        }
+      },
+      "chicken": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "variants": {
+          "key": "query.is_baby ? 'baby' : query.property('minecraft:sound_variant')",
+          "map": {
+            "default": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "death": {
+                  "sound": "mob.chicken.death",
+                  "volume": 0.5,
+                  "pitch": 0.9
+                }
+              }
+            },
+            "picky": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "hurt": "mob.picky_chicken.hurt",
+                "death": "mob.picky_chicken.death"
+              }
+            }
+          }
+        }
+      },
+      "cow": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "variants": {
+          "key": "query.property('minecraft:sound_variant')",
+          "map": {
+            "default": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "death": {
+                  "sound": "mob.cow.death",
+                  "volume": 0.5,
+                  "pitch": 0.9
+                }
+              }
+            },
+            "moody": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "hurt": "mob.moody_cow.hurt",
+                "death": "mob.moody_cow.death"
+              }
+            }
+          }
+        }
+      },
+      "cat": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "variants": {
+          "key": "query.is_baby ? 'baby' : query.property('minecraft:sound_variant')",
+          "map": {
+            "royal": {
+              "pitch": 1.0,
+              "volume": 1.0,
+              "events": {
+                "hurt": "mob.royal_cat.hurt",
+                "death": "mob.royal_cat.death"
+              }
+            }
+          }
+        }
+      },
+      "sheep": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "hurt": "mob.sheep.hurt",
+          "death": "mob.sheep.death"
+        }
+      },
+      "zombie": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "block.turtle_egg.attack": "mob.zombie.destroy_egg"
+        }
+      },
+      "husk": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "block.turtle_egg.attack": "mob.zombie.destroy_egg"
+        }
+      },
+      "zombie_pigman": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "block.turtle_egg.attack": "mob.zombie.destroy_egg"
+        }
+      },
+      "zombie_villager_v2": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "block.turtle_egg.attack": "mob.zombie.destroy_egg"
+        }
+      },
+      "fishing_hook": {
+        "events": {
+          "throw": {
+            "sound": "entity.fishing_bobber.throw",
+            "volume": 0.5,
+            "pitch": [0.33, 0.5]
+          },
+          "splash": {
+            "sound": "mob.fishing_bobber.splash",
+            "volume": 0.25,
+            "pitch": [0.6, 1.4]
+          }
+        }
+      },
+      "splash_potion": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.splash_potion.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          },
+          "land": {
+            "sound": "entity.splash_potion.break",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      }
+    }
+  },
+  "individual_event_sounds": {
+    "events": {
+      "convert_to_drowned": {
+        "sound": "entity.zombie.converted_to_drowned",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "convert_to_frostbite": {
+        "sound": "mob.zombie.converted_to_frostbite",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "teleport": {
+        "sound": "entity.generic.teleport",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      // Pretty much an alias of "leashknot.place", but defined separately for clarity.
+      "lead.leash": {
+        "sound": "leashknot.tied",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      // Pretty much an alias of "leashknot.break", but defined separetly for clarity.
+      "lead.unleash": {
+        "sound": "leashknot.untied",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "lead.break": {
+        "sound": "leashknot.break",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "leashknot.break": {
+        "sound": "leashknot.untied",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "leashknot.place": {
+        "sound": "leashknot.tied",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      "record.flurry": {
+        "sound": "record.flurry",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    }
+  }
+}

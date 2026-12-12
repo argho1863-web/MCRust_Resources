@@ -1,0 +1,883 @@
+{
+    "content": [
+        {
+            "path": "biomes/cold_ocean.biome.json"
+        },
+        {
+            "path": "biomes/cold_taiga.biome.json"
+        },
+        {
+            "path": "biomes/cold_taiga_mutated.biome.json"
+        },
+        {
+            "path": "biomes/deep_cold_ocean.biome.json"
+        },
+        {
+            "path": "biomes/extreme_hills_edge.biome.json"
+        },
+        {
+            "path": "biomes/extreme_hills_plus_trees.biome.json"
+        },
+        {
+            "path": "biomes/ice_caves.biome.json"
+        },
+        {
+            "path": "biomes/legacy_frozen_ocean.biome.json"
+        },
+        {
+            "path": "biomes/stony_peaks.biome.json"
+        },
+        {
+            "path": "blocks/calcite_double_slab.block.json"
+        },
+        {
+            "path": "blocks/calcite_pillar.block.json"
+        },
+        {
+            "path": "blocks/calcite_slab.block.json"
+        },
+        {
+            "path": "blocks/calcite_stairs.block.json"
+        },
+        {
+            "path": "blocks/calcite_wall.block.json"
+        },
+        {
+            "path": "blocks/chiseled_packed_ice.block.json"
+        },
+        {
+            "path": "blocks/chiseled_soulshale.block.json"
+        },
+        {
+            "path": "blocks/packed_ice_brick_double_slab.block.json"
+        },
+        {
+            "path": "blocks/packed_ice_brick_slab.block.json"
+        },
+        {
+            "path": "blocks/packed_ice_brick_stairs.block.json"
+        },
+        {
+            "path": "blocks/packed_ice_brick_wall.block.json"
+        },
+        {
+            "path": "blocks/packed_ice_bricks.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_brick_double_slab.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_brick_slab.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_brick_stairs.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_brick_wall.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_bricks.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_double_slab.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_slab.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_stairs.block.json"
+        },
+        {
+            "path": "blocks/polished_calcite_wall.block.json"
+        },
+        {
+            "path": "blocks/snow_brick_double_slab.block.json"
+        },
+        {
+            "path": "blocks/snow_brick_slab.block.json"
+        },
+        {
+            "path": "blocks/snow_brick_stairs.block.json"
+        },
+        {
+            "path": "blocks/snow_brick_wall.block.json"
+        },
+        {
+            "path": "blocks/snow_bricks.block.json"
+        },
+        {
+            "path": "entities/arrow.json"
+        },
+        {
+            "path": "entities/bogged.json"
+        },
+        {
+            "path": "entities/breeze_wind_charge_projectile.json"
+        },
+        {
+            "path": "entities/camel_husk.json"
+        },
+        {
+            "path": "entities/dragon_fireball.json"
+        },
+        {
+            "path": "entities/drowned.json"
+        },
+        {
+            "path": "entities/egg.json"
+        },
+        {
+            "path": "entities/elder_guardian.json"
+        },
+        {
+            "path": "entities/evocation_illager.json"
+        },
+        {
+            "path": "entities/fireball.json"
+        },
+        {
+            "path": "entities/frog.json"
+        },
+        {
+            "path": "entities/frostbite.json"
+        },
+        {
+            "path": "entities/guardian.json"
+        },
+        {
+            "path": "entities/husk.json"
+        },
+        {
+            "path": "entities/ice_ball.json"
+        },
+        {
+            "path": "entities/lingering_potion.json"
+        },
+        {
+            "path": "entities/llama_spit.json"
+        },
+        {
+            "path": "entities/parched.json"
+        },
+        {
+            "path": "entities/phantom.json"
+        },
+        {
+            "path": "entities/piglin.json"
+        },
+        {
+            "path": "entities/pillager.json"
+        },
+        {
+            "path": "entities/player.json"
+        },
+        {
+            "path": "entities/polar_bear.json"
+        },
+        {
+            "path": "entities/shulker_bullet.json"
+        },
+        {
+            "path": "entities/skeleton.json"
+        },
+        {
+            "path": "entities/skeleton_horse.json"
+        },
+        {
+            "path": "entities/small_fireball.json"
+        },
+        {
+            "path": "entities/snow_golem.json"
+        },
+        {
+            "path": "entities/snowball.json"
+        },
+        {
+            "path": "entities/splash_potion.json"
+        },
+        {
+            "path": "entities/stray.json"
+        },
+        {
+            "path": "entities/sulfur_cube.json"
+        },
+        {
+            "path": "entities/thrown_trident.json"
+        },
+        {
+            "path": "entities/vindicator.json"
+        },
+        {
+            "path": "entities/wither_skeleton.json"
+        },
+        {
+            "path": "entities/xp_bottle.json"
+        },
+        {
+            "path": "entities/zoglin.json"
+        },
+        {
+            "path": "entities/zombie.json"
+        },
+        {
+            "path": "entities/zombie_horse.json"
+        },
+        {
+            "path": "entities/zombie_nautilus.json"
+        },
+        {
+            "path": "entities/zombie_pigman.json"
+        },
+        {
+            "path": "entities/zombie_villager_v2.json"
+        },
+        {
+            "path": "feature_rules/ice_caves_after_surface_ice_crystal_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/ice_caves_after_surface_icicle_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/ice_caves_after_surface_large_icicle_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/ice_caves_after_surface_snow_layer_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/ice_caves_surface_ice_crevasse_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_andesite_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_andesite_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_coal_ore_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_coal_ore_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_copper_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_diamond_ore_buried_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_diamond_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_diamond_ore_large_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_diorite_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_diorite_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_dirt_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_glow_lichen_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_gold_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_gold_ore_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_granite_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_granite_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_gravel_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_coal_ore_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_coal_ore_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_copper_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_diamond_ore_buried_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_diamond_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_diamond_ore_large_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_gold_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_gold_ore_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_iron_ore_middle_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_iron_ore_small_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_iron_ore_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_lapis_ore_buried_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_lapis_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_redstone_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_hosted_redstone_ore_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_andesite_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_andesite_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_diorite_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_diorite_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_dirt_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_granite_lower_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_granite_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_intrusive_gravel_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_iron_ore_middle_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_iron_ore_small_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_iron_ore_upper_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_lapis_ore_buried_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_lapis_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_redstone_ore_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_underground_redstone_ore_lower_feature.json"
+        },
+        {
+            "path": "features/deepslate_ore_host_feature.json"
+        },
+        {
+            "path": "features/hosted_coal_ore_feature.json"
+        },
+        {
+            "path": "features/hosted_coal_ore_upper_feature.json"
+        },
+        {
+            "path": "features/hosted_copper_ore_feature.json"
+        },
+        {
+            "path": "features/hosted_diamond_ore_buried_feature.json"
+        },
+        {
+            "path": "features/hosted_diamond_ore_feature.json"
+        },
+        {
+            "path": "features/hosted_diamond_ore_large_feature.json"
+        },
+        {
+            "path": "features/hosted_gold_ore_feature.json"
+        },
+        {
+            "path": "features/hosted_gold_ore_lower_feature.json"
+        },
+        {
+            "path": "features/hosted_iron_ore_feature.json"
+        },
+        {
+            "path": "features/hosted_iron_ore_small_feature.json"
+        },
+        {
+            "path": "features/hosted_lapis_ore_buried_feature.json"
+        },
+        {
+            "path": "features/hosted_lapis_ore_feature.json"
+        },
+        {
+            "path": "features/hosted_redstone_ore_feature.json"
+        },
+        {
+            "path": "features/ice_crevasse_feature.json"
+        },
+        {
+            "path": "features/ice_crevasse_snap_to_floor_feature.json"
+        },
+        {
+            "path": "features/ice_crystal_scatter_feature.json"
+        },
+        {
+            "path": "features/ice_crystal_single_block_feature.json"
+        },
+        {
+            "path": "features/ice_crystal_snap_to_floor_feature.json"
+        },
+        {
+            "path": "features/intrusive_andesite_feature.json"
+        },
+        {
+            "path": "features/intrusive_diorite_feature.json"
+        },
+        {
+            "path": "features/intrusive_dirt_feature.json"
+        },
+        {
+            "path": "features/intrusive_granite_feature.json"
+        },
+        {
+            "path": "features/intrusive_gravel_ore_feature.json"
+        },
+        {
+            "path": "features/snow_layer_feature.json"
+        },
+        {
+            "path": "features/snow_layer_scatter_feature.json"
+        },
+        {
+            "path": "features/snow_layer_snap_to_floor_feature.json"
+        },
+        {
+            "path": "features/stone_ore_host_feature.json"
+        },
+        {
+            "path": "item_catalog/crafting_item_catalog.json"
+        },
+        {
+            "path": "items/ice_ball.json"
+        },
+        {
+            "path": "items/ice_crystal.json"
+        },
+        {
+            "path": "items/icicle.json"
+        },
+        {
+            "path": "loot_tables/blocks/calcite_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/calcite_pillar.json"
+        },
+        {
+            "path": "loot_tables/blocks/calcite_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/calcite_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/calcite_wall.json"
+        },
+        {
+            "path": "loot_tables/blocks/chiseled_packed_ice.json"
+        },
+        {
+            "path": "loot_tables/blocks/chiseled_soulshale.json"
+        },
+        {
+            "path": "loot_tables/blocks/packed_ice_brick_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/packed_ice_brick_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/packed_ice_brick_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/packed_ice_brick_wall.json"
+        },
+        {
+            "path": "loot_tables/blocks/packed_ice_bricks.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_brick_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_brick_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_brick_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_brick_wall.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_bricks.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/polished_calcite_wall.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_shrub.json"
+        },
+        {
+            "path": "loot_tables/blocks/shelf_mushroom_growth_0.json"
+        },
+        {
+            "path": "loot_tables/blocks/shelf_mushroom_growth_1.json"
+        },
+        {
+            "path": "loot_tables/blocks/snow_brick_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/snow_brick_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/snow_brick_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/snow_brick_wall.json"
+        },
+        {
+            "path": "loot_tables/blocks/snow_bricks.json"
+        },
+        {
+            "path": "loot_tables/chests/ancient_city.json"
+        },
+        {
+            "path": "loot_tables/chests/igloo_chest.json"
+        },
+        {
+            "path": "loot_tables/entities/frostbite.json"
+        },
+        {
+            "path": "loot_tables/entities/frostbite_ranged_equipment.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "poi/blocks/armorer.json"
+        },
+        {
+            "path": "poi/blocks/bee_nest.json"
+        },
+        {
+            "path": "poi/blocks/beehive.json"
+        },
+        {
+            "path": "poi/blocks/butcher.json"
+        },
+        {
+            "path": "poi/blocks/cartographer.json"
+        },
+        {
+            "path": "poi/blocks/cleric.json"
+        },
+        {
+            "path": "poi/blocks/farmer.json"
+        },
+        {
+            "path": "poi/blocks/fisherman.json"
+        },
+        {
+            "path": "poi/blocks/fletcher.json"
+        },
+        {
+            "path": "poi/blocks/home.json"
+        },
+        {
+            "path": "poi/blocks/leatherworker.json"
+        },
+        {
+            "path": "poi/blocks/librarian.json"
+        },
+        {
+            "path": "poi/blocks/lightning_rod.json"
+        },
+        {
+            "path": "poi/blocks/lodestone.json"
+        },
+        {
+            "path": "poi/blocks/mason.json"
+        },
+        {
+            "path": "poi/blocks/meeting.json"
+        },
+        {
+            "path": "poi/blocks/shepherd.json"
+        },
+        {
+            "path": "poi/blocks/toolsmith.json"
+        },
+        {
+            "path": "poi/blocks/weaponsmith.json"
+        },
+        {
+            "path": "poi/tags/village.json"
+        },
+        {
+            "path": "recipes/brew_awkward_iceball_potion.json"
+        },
+        {
+            "path": "recipes/brew_freezing_redstone.json"
+        },
+        {
+            "path": "recipes/calcite_pillar.json"
+        },
+        {
+            "path": "recipes/calcite_slab.json"
+        },
+        {
+            "path": "recipes/calcite_stairs.json"
+        },
+        {
+            "path": "recipes/calcite_wall.json"
+        },
+        {
+            "path": "recipes/chiseled_packed_ice.json"
+        },
+        {
+            "path": "recipes/packed_ice_brick_slab.json"
+        },
+        {
+            "path": "recipes/packed_ice_brick_stairs.json"
+        },
+        {
+            "path": "recipes/packed_ice_brick_wall.json"
+        },
+        {
+            "path": "recipes/packed_ice_bricks.json"
+        },
+        {
+            "path": "recipes/polished_calcite.json"
+        },
+        {
+            "path": "recipes/polished_calcite_brick_slab.json"
+        },
+        {
+            "path": "recipes/polished_calcite_brick_stairs.json"
+        },
+        {
+            "path": "recipes/polished_calcite_brick_wall.json"
+        },
+        {
+            "path": "recipes/polished_calcite_bricks.json"
+        },
+        {
+            "path": "recipes/polished_calcite_slab.json"
+        },
+        {
+            "path": "recipes/polished_calcite_stairs.json"
+        },
+        {
+            "path": "recipes/polished_calcite_wall.json"
+        },
+        {
+            "path": "recipes/snow_brick_slab.json"
+        },
+        {
+            "path": "recipes/snow_brick_stairs.json"
+        },
+        {
+            "path": "recipes/snow_brick_wall.json"
+        },
+        {
+            "path": "recipes/snow_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_calcite_pillar_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_calcite_slab_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_calcite_stairs_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_calcite_wall_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_chiseled_packed_ice_from_packed_ice.json"
+        },
+        {
+            "path": "recipes/stonecutter_chiseled_packed_ice_from_packed_ice_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_brick_slab_from_packed_ice.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_brick_slab_from_packed_ice_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_brick_stairs_from_packed_ice.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_brick_stairs_from_packed_ice_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_brick_wall_from_packed_ice.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_brick_wall_from_packed_ice_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_packed_ice_bricks_from_packed_ice.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_slab_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_slab_from_polished_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_slab_from_polished_calcite_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_stairs_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_stairs_from_polished_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_stairs_from_polished_calcite_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_wall_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_wall_from_polished_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_brick_wall_from_polished_calcite_bricks.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_bricks_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_bricks_from_polished_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_slab_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_slab_from_polished_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_stairs_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_stairs_from_polished_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_wall_from_calcite.json"
+        },
+        {
+            "path": "recipes/stonecutter_polished_calcite_wall_from_polished_calcite.json"
+        },
+        {
+            "path": "spawn_rules/frostbite.json"
+        },
+        {
+            "path": "spawn_rules/polar_bear.json"
+        },
+        {
+            "path": "spawn_rules/skeleton.json"
+        },
+        {
+            "path": "spawn_rules/spider.json"
+        },
+        {
+            "path": "spawn_rules/stray.json"
+        },
+        {
+            "path": "spawn_rules/zombie.json"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_pine_taiga/campsite_old_growth_pine_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_spruce_taiga/campsite_old_growth_spruce_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/pale_garden/campsite_pale_garden_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/snowy_taiga/campsite_snowy_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_6.nbt"
+        },
+        {
+            "path": "trading/economy_trades/wandering_trader_trades.json"
+        }
+    ]
+}

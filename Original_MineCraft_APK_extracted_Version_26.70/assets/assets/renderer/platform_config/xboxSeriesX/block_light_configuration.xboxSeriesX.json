@@ -1,0 +1,70 @@
+{
+  //==================================
+  "low": {
+    "point_lights_enabled": false,
+    "point_light_budgets": {
+      "max_point_lights": 32
+    },
+    "point_light_shadows": {
+      "bias": 0.001,
+      "slope_bias": 0.002,
+      "start_tile_dimension": 8,
+      "min_tile_dimension": 8,
+      "max_tile_dimension": 64,
+      "tile_growth_increment": 8,
+      "min_growth_threshold": 1,
+      "atlas_resolution": 1024
+    }
+  },
+  //=============================================
+  "medium": {
+    "point_lights_enabled": false,
+    "point_light_budgets": {
+      "max_point_lights": 64
+    },
+    "point_light_shadows": {
+      "bias": 0.0065,
+      "slope_bias": 0.0065,
+      "start_tile_dimension": 16,
+      "min_tile_dimension": 8,
+      "max_tile_dimension": 32,
+      "tile_growth_increment": 16,
+      "min_growth_threshold": 8,
+      "atlas_resolution": 1024
+    }
+  },
+  //=============================================
+  "high": {
+    "point_lights_enabled": true,
+    "point_light_budgets": {
+      "max_point_lights": 128
+    },
+    "point_light_shadows": {
+      "bias": 0.004,
+      "slope_bias": 0.004,
+      "start_tile_dimension": 32,
+      "min_tile_dimension": 16,
+      "max_tile_dimension": 64,
+      "tile_growth_increment": 32,
+      "min_growth_threshold": 16,
+      "atlas_resolution": 2048
+    }
+  },
+  //=============================================
+  "ultra": {
+    "point_lights_enabled": true,
+    "point_light_budgets": {
+      "max_point_lights": 256
+    },
+    "point_light_shadows": {
+      "bias": 0.001,
+      "slope_bias": 0.001,
+      "start_tile_dimension": 64,
+      "min_tile_dimension": 32,
+      "max_tile_dimension": 128,
+      "tile_growth_increment": 64,
+      "min_growth_threshold": 32,
+      "atlas_resolution": 2048
+    }
+  }
+}

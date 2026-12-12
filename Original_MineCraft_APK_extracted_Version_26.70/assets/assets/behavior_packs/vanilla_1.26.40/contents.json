@@ -1,0 +1,463 @@
+{
+    "content": [
+        {
+            "path": "entities/arrow.json"
+        },
+        {
+            "path": "entities/breeze_wind_charge_projectile.json"
+        },
+        {
+            "path": "entities/dragon_fireball.json"
+        },
+        {
+            "path": "entities/egg.json"
+        },
+        {
+            "path": "entities/ender_pearl.json"
+        },
+        {
+            "path": "entities/fireball.json"
+        },
+        {
+            "path": "entities/fishing_hook.json"
+        },
+        {
+            "path": "entities/lingering_potion.json"
+        },
+        {
+            "path": "entities/llama_spit.json"
+        },
+        {
+            "path": "entities/shulker_bullet.json"
+        },
+        {
+            "path": "entities/small_fireball.json"
+        },
+        {
+            "path": "entities/snowball.json"
+        },
+        {
+            "path": "entities/splash_potion.json"
+        },
+        {
+            "path": "entities/sulfur_cube.json"
+        },
+        {
+            "path": "entities/thrown_trident.json"
+        },
+        {
+            "path": "entities/turtle.json"
+        },
+        {
+            "path": "entities/wind_charge_projectile.json"
+        },
+        {
+            "path": "entities/wither_skull.json"
+        },
+        {
+            "path": "entities/wither_skull_dangerous.json"
+        },
+        {
+            "path": "entities/xp_bottle.json"
+        },
+        {
+            "path": "item_catalog/crafting_item_catalog.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "recipes/cracked_deepslate_bricks_furnace.json"
+        },
+        {
+            "path": "recipes/cracked_deepslate_tiles_furnace.json"
+        },
+        {
+            "path": "recipes/deepslate_furnace.json"
+        },
+        {
+            "path": "recipes/furnace_acacia_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_ancient_debris.json"
+        },
+        {
+            "path": "recipes/furnace_azalea_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_beef.json"
+        },
+        {
+            "path": "recipes/furnace_birch_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_cactus.json"
+        },
+        {
+            "path": "recipes/furnace_chainmail_boots.json"
+        },
+        {
+            "path": "recipes/furnace_chainmail_chestplate.json"
+        },
+        {
+            "path": "recipes/furnace_chainmail_helmet.json"
+        },
+        {
+            "path": "recipes/furnace_chainmail_leggings.json"
+        },
+        {
+            "path": "recipes/furnace_cherry_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_chicken.json"
+        },
+        {
+            "path": "recipes/furnace_chorus_fruit.json"
+        },
+        {
+            "path": "recipes/furnace_clay.json"
+        },
+        {
+            "path": "recipes/furnace_clay_ball.json"
+        },
+        {
+            "path": "recipes/furnace_coal_ore.json"
+        },
+        {
+            "path": "recipes/furnace_cobblestone.json"
+        },
+        {
+            "path": "recipes/furnace_copper.json"
+        },
+        {
+            "path": "recipes/furnace_copper_axe.json"
+        },
+        {
+            "path": "recipes/furnace_copper_boots.json"
+        },
+        {
+            "path": "recipes/furnace_copper_chestplate.json"
+        },
+        {
+            "path": "recipes/furnace_copper_helmet.json"
+        },
+        {
+            "path": "recipes/furnace_copper_hoe.json"
+        },
+        {
+            "path": "recipes/furnace_copper_leggings.json"
+        },
+        {
+            "path": "recipes/furnace_copper_nautilus_armor.json"
+        },
+        {
+            "path": "recipes/furnace_copper_ore.json"
+        },
+        {
+            "path": "recipes/furnace_copper_pickaxe.json"
+        },
+        {
+            "path": "recipes/furnace_copper_shovel.json"
+        },
+        {
+            "path": "recipes/furnace_copper_spear.json"
+        },
+        {
+            "path": "recipes/furnace_copper_sword.json"
+        },
+        {
+            "path": "recipes/furnace_cracked_nether_bricks.json"
+        },
+        {
+            "path": "recipes/furnace_cracked_polished_blackstone_bricks.json"
+        },
+        {
+            "path": "recipes/furnace_dark_oak_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_coal_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_copper_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_diamond_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_emerald_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_gold_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_iron_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_lapis_ore.json"
+        },
+        {
+            "path": "recipes/furnace_deepslate_redstone_ore.json"
+        },
+        {
+            "path": "recipes/furnace_diamond_ore.json"
+        },
+        {
+            "path": "recipes/furnace_emerald_ore.json"
+        },
+        {
+            "path": "recipes/furnace_fish.json"
+        },
+        {
+            "path": "recipes/furnace_flowering_azalea_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_gold.json"
+        },
+        {
+            "path": "recipes/furnace_gold_ore.json"
+        },
+        {
+            "path": "recipes/furnace_golden_axe.json"
+        },
+        {
+            "path": "recipes/furnace_golden_boots.json"
+        },
+        {
+            "path": "recipes/furnace_golden_chestplate.json"
+        },
+        {
+            "path": "recipes/furnace_golden_helmet.json"
+        },
+        {
+            "path": "recipes/furnace_golden_hoe.json"
+        },
+        {
+            "path": "recipes/furnace_golden_leggings.json"
+        },
+        {
+            "path": "recipes/furnace_golden_nautilus_armor.json"
+        },
+        {
+            "path": "recipes/furnace_golden_pickaxe.json"
+        },
+        {
+            "path": "recipes/furnace_golden_shovel.json"
+        },
+        {
+            "path": "recipes/furnace_golden_spear.json"
+        },
+        {
+            "path": "recipes/furnace_golden_sword.json"
+        },
+        {
+            "path": "recipes/furnace_horse_armor_copper.json"
+        },
+        {
+            "path": "recipes/furnace_horse_armor_gold.json"
+        },
+        {
+            "path": "recipes/furnace_horse_armor_iron.json"
+        },
+        {
+            "path": "recipes/furnace_iron.json"
+        },
+        {
+            "path": "recipes/furnace_iron_axe.json"
+        },
+        {
+            "path": "recipes/furnace_iron_boots.json"
+        },
+        {
+            "path": "recipes/furnace_iron_chestplate.json"
+        },
+        {
+            "path": "recipes/furnace_iron_helmet.json"
+        },
+        {
+            "path": "recipes/furnace_iron_hoe.json"
+        },
+        {
+            "path": "recipes/furnace_iron_leggings.json"
+        },
+        {
+            "path": "recipes/furnace_iron_nautilus_armor.json"
+        },
+        {
+            "path": "recipes/furnace_iron_ore.json"
+        },
+        {
+            "path": "recipes/furnace_iron_pickaxe.json"
+        },
+        {
+            "path": "recipes/furnace_iron_shovel.json"
+        },
+        {
+            "path": "recipes/furnace_iron_spear.json"
+        },
+        {
+            "path": "recipes/furnace_iron_sword.json"
+        },
+        {
+            "path": "recipes/furnace_jungle_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_kelp.json"
+        },
+        {
+            "path": "recipes/furnace_lapis_ore.json"
+        },
+        {
+            "path": "recipes/furnace_log.json"
+        },
+        {
+            "path": "recipes/furnace_log_mangrove.json"
+        },
+        {
+            "path": "recipes/furnace_mangrove_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_mangrove_wood.json"
+        },
+        {
+            "path": "recipes/furnace_mutton_raw.json"
+        },
+        {
+            "path": "recipes/furnace_nether_gold_ore.json"
+        },
+        {
+            "path": "recipes/furnace_netherrack.json"
+        },
+        {
+            "path": "recipes/furnace_oak_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_pale_oak_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_porkchop.json"
+        },
+        {
+            "path": "recipes/furnace_potato.json"
+        },
+        {
+            "path": "recipes/furnace_quartz_block.json"
+        },
+        {
+            "path": "recipes/furnace_quartz_ore.json"
+        },
+        {
+            "path": "recipes/furnace_rabbit.json"
+        },
+        {
+            "path": "recipes/furnace_red_sand.json"
+        },
+        {
+            "path": "recipes/furnace_red_sandstone.json"
+        },
+        {
+            "path": "recipes/furnace_redstone_ore.json"
+        },
+        {
+            "path": "recipes/furnace_resin_brick.json"
+        },
+        {
+            "path": "recipes/furnace_salmon.json"
+        },
+        {
+            "path": "recipes/furnace_sand.json"
+        },
+        {
+            "path": "recipes/furnace_sandstone.json"
+        },
+        {
+            "path": "recipes/furnace_sea_pickle.json"
+        },
+        {
+            "path": "recipes/furnace_smooth_basalt.json"
+        },
+        {
+            "path": "recipes/furnace_sponge.json"
+        },
+        {
+            "path": "recipes/furnace_spruce_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay0.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay1.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay10.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay11.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay12.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay13.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay14.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay15.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay2.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay3.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay4.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay5.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay6.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay7.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay8.json"
+        },
+        {
+            "path": "recipes/furnace_stained_hardened_clay9.json"
+        },
+        {
+            "path": "recipes/furnace_stone.json"
+        },
+        {
+            "path": "recipes/furnace_stone_brick.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_acacia_log.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_birch_log.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_dark_oak_log.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_jungle_log.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_mangrove_log.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_mangrove_wood.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_oak_log.json"
+        },
+        {
+            "path": "recipes/furnace_stripped_spruce_log.json"
+        }
+    ]
+}

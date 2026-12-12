@@ -1,0 +1,12 @@
+android
+ios
+pc
+ps4
+ps4Pro
+ps5
+ps5Pro
+switch
+xboxOneS
+xboxOneX
+xboxSeriesS
+xboxSeriesX

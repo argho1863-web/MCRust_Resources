@@ -1,0 +1,19 @@
+{
+    "content": [
+        {
+            "path": "animations/shield.animation.json"
+        },
+        {
+            "path": "blocks.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "sounds.json"
+        },
+        {
+            "path": "sounds/sound_definitions.json"
+        }
+    ]
+}

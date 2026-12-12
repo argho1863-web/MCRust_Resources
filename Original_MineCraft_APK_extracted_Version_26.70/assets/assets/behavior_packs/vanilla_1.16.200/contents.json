@@ -1,0 +1,13 @@
+{
+    "content": [
+        {
+            "path": "entities/bee.json"
+        },
+        {
+            "path": "entities/boat.json"
+        },
+        {
+            "path": "manifest.json"
+        }
+    ]
+}

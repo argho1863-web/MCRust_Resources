@@ -1,0 +1,70 @@
+{
+    "content": [
+        {
+            "path": "animation_controllers/player.animation_controllers.json"
+        },
+        {
+            "path": "animation_controllers/shield.animation_controllers.json"
+        },
+        {
+            "path": "animation_controllers/trident.animation_controllers.json"
+        },
+        {
+            "path": "animations/bow.animation.json"
+        },
+        {
+            "path": "animations/crossbow.animation.json"
+        },
+        {
+            "path": "animations/humanoid.animation.json"
+        },
+        {
+            "path": "animations/player.animation.json"
+        },
+        {
+            "path": "animations/player_firstperson.animation.json"
+        },
+        {
+            "path": "animations/spear.animation.json"
+        },
+        {
+            "path": "animations/spyglass.animation.json"
+        },
+        {
+            "path": "animations/trident.animation.json"
+        },
+        {
+            "path": "attachables/bow.json"
+        },
+        {
+            "path": "attachables/crossbow.entity.json"
+        },
+        {
+            "path": "attachables/shield.entity.json"
+        },
+        {
+            "path": "attachables/spyglass.json"
+        },
+        {
+            "path": "attachables/trident.entity.json"
+        },
+        {
+            "path": "entity/player.entity.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "models/entity/bow.geo.json"
+        },
+        {
+            "path": "models/entity/spyglass.geo.json"
+        },
+        {
+            "path": "render_controllers/player.render_controllers.json"
+        },
+        {
+            "path": "ui/hud_screen.json"
+        }
+    ]
+}

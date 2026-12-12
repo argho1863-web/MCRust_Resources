@@ -1,0 +1,181 @@
+{
+  "block_sounds": {
+    "poplar_leaves": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "default": "",
+        "ambient": "block.poplar_leaves.ambient",
+        "break": {
+          "sound": "block.poplar_leaves.break",
+          "volume": 0.8,
+          "pitch": 1.2
+          },
+        "place": {
+          "sound": "block.poplar_leaves.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.poplar_leaves.hit",
+          "pitch": 0.8
+        }
+      }
+    },
+    "shelf_mushroom": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "break": {
+          "sound": "block.shelf_mushroom.break",
+          "volume": 0.8,
+          "pitch": 1.2
+          },
+        "place": {
+          "sound": "block.shelf_mushroom.place",
+          "pitch": 0.8
+        }
+      }
+    },
+    "red_shrub": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "break": {
+          "sound": "block.red_shrub.break",
+          "volume": 0.8,
+          "pitch": 1.2
+          },
+        "place": {
+          "sound": "block.red_shrub.place",
+          "pitch": 0.8
+        }
+      }
+    },
+     "straw_bed": {
+      "volume": 1.0,
+      "pitch": 1.0,
+      "events": {
+        "break": {
+          "sound": "block.straw_bed.break",
+          "volume": 0.8,
+          "pitch": 1.2
+        },
+        "place": {
+          "sound": "block.straw_bed.place",
+          "pitch": 0.8
+        },
+        "hit": {
+          "sound": "block.straw_bed.hit",
+          "volume": 0.3,
+          "pitch": 0.5
+        },
+        "straw_bed.break_leave": {
+          "sound": "block.straw_bed.break_leave",
+          "volume": 1.0,
+          "pitch": 1.0
+        }
+      }
+    }
+
+},
+  "interactive_sounds": {
+    "block_sounds": {
+        "shelf_mushroom": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.shelf_mushroom.step",
+            "volume": 0.3,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.shelf_mushroom.fall",
+            "volume": 1.0,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.shelf_mushroom.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.shelf_mushroom.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          }
+        }
+      },
+      "poplar_leaves": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.poplar_leaves.step",
+            "volume": 0.3,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.poplar_leaves.fall",
+            "volume": 1.0,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.poplar_leaves.jump",
+            "volume": 0.4,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.poplar_leaves.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          }
+        }
+      },
+      "straw_bed": {
+        "volume": 1.0,
+        "pitch": 1.0,
+        "events": {
+          "step": {
+            "sound": "block.straw_bed.step",
+            "volume": 0.3,
+            "pitch": 1.0
+          },
+          "fall": {
+            "sound": "block.straw_bed.fall",
+            "volume": 1.0,
+            "pitch": 0.75
+          },
+          "jump": {
+            "sound": "block.straw_bed.jump",
+            "volume": 0.4,
+            "pitch": 1.0
+          },
+          "land": {
+            "sound": "block.straw_bed.land",
+            "volume": 0.4,
+            "pitch": 1.0
+          }
+        }
+      }
+    }
+  },
+  "entity_sounds": {
+    "entities": {
+      "cushion": {
+        "volume": 1.0,
+        "pitch": [ 0.8, 1.2 ],
+        "events": {
+          "spawn": "entity.cushion.place",
+          "death": "entity.cushion.break",
+          "mount": "entity.cushion.sit",
+          "dismount": "entity.cushion.get_up"
+        }
+      }
+    }
+  },
+  "individual_event_sounds": {
+    "events": {
+    }
+  }
+}

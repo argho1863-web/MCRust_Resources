@@ -1,0 +1,85 @@
+{
+  "switch": {
+    "tiers": {
+      "handheld": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "medium",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "off",
+            "shadows": "low",
+            "upscaling_mode": "bilinear",
+            "target_resolution": "720p",
+            "volumetric_fog": "off",
+            "lighting_mixed_res_enabled": true
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 16,
+            "block_lights": "low",
+            "reflections": "low",
+            "shadows": "medium",
+            "upscaling_mode": "bilinear",
+            "target_resolution": "1080p",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": true
+          }
+        }
+      ],
+      "docked": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "off",
+            "shadows": "low",
+            "target_resolution": "1080p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "off",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 16,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "ultra",
+            "target_resolution": "1440p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ]
+    },
+    "block_light_config": {
+      "file": "block_light_configuration.switch.json"
+    },
+    "reflection_config": {
+      "file": "reflection_configuration.switch.json"
+    },
+    "render_distance_config": {
+      "file": "render_distance_configuration.switch.json"
+    },
+    "shadow_config": {
+      "file": "shadow_configuration.switch.json"
+    },
+    "volumetric_fog_config": {
+      "file": "volumetric_fog_configuration.switch.json"
+    }
+  }
+}

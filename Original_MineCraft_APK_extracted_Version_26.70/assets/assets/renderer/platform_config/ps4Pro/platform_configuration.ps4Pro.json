@@ -1,0 +1,85 @@
+{
+  "ps4Pro": {
+    "tiers": {
+      "PS4_Pro": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "low",
+            "default_deferred_distance": 10,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_resolution": "1440p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 14,
+            "block_lights": "low",
+            "reflections": "high",
+            "shadows": "high",
+            "target_resolution": "1440p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "high",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "PS5_Emu": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "low",
+            "default_deferred_distance": 10,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_resolution": "2160p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 14,
+            "block_lights": "low",
+            "reflections": "ultra",
+            "shadows": "high",
+            "target_resolution": "2160p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "ultra",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ]
+    },
+    "block_light_config": {
+      "file": "block_light_configuration.ps4Pro.json"
+    },
+    "reflection_config": {
+      "file": "reflection_configuration.ps4Pro.json"
+    },
+    "render_distance_config": {
+      "file": "render_distance_configuration.ps4Pro.json"
+    },
+    "shadow_config": {
+      "file": "shadow_configuration.ps4Pro.json"
+    },
+    "volumetric_fog_config": {
+      "file": "volumetric_fog_configuration.ps4Pro.json"
+    }
+  }
+}

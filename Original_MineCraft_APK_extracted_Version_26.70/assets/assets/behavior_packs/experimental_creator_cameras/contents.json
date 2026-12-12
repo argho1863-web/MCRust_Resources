@@ -1,0 +1,10 @@
+{
+    "content": [
+        {
+            "path": "cameras/presets/control_scheme_camera.json"
+        },
+        {
+            "path": "manifest.json"
+        }
+    ]
+}

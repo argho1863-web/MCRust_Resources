@@ -1,0 +1,5 @@
+{
+  "deferred_render_distance_configuration": {
+    "render_distance_levels": [ 6, 8, 10, 12 ]
+  }
+}

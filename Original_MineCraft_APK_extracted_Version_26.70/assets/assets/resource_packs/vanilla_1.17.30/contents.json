@@ -1,0 +1,25 @@
+{
+    "content": [
+        {
+            "path": "animation_controllers/skeleton.animation_controllers.json"
+        },
+        {
+            "path": "animations/player_firstperson.animation.json"
+        },
+        {
+            "path": "animations/skeleton.animation.json"
+        },
+        {
+            "path": "entity/stray.entity.json"
+        },
+        {
+            "path": "entity/stray.v1.0.entity.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "sounds.json"
+        }
+    ]
+}

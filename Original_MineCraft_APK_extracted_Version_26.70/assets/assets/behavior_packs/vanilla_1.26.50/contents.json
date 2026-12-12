@@ -1,0 +1,2617 @@
+{
+    "content": [
+        {
+            "path": "biomes/bamboo_jungle.biome.json"
+        },
+        {
+            "path": "biomes/birch_forest.biome.json"
+        },
+        {
+            "path": "biomes/birch_forest_mutated.biome.json"
+        },
+        {
+            "path": "biomes/cherry_grove.biome.json"
+        },
+        {
+            "path": "biomes/cold_taiga.biome.json"
+        },
+        {
+            "path": "biomes/dappled_forest.biome.json"
+        },
+        {
+            "path": "biomes/deep_lukewarm_ocean.biome.json"
+        },
+        {
+            "path": "biomes/deep_warm_ocean.biome.json"
+        },
+        {
+            "path": "biomes/extreme_hills_plus_trees.biome.json"
+        },
+        {
+            "path": "biomes/flower_forest.biome.json"
+        },
+        {
+            "path": "biomes/forest.biome.json"
+        },
+        {
+            "path": "biomes/jungle_edge.biome.json"
+        },
+        {
+            "path": "biomes/lukewarm_ocean.biome.json"
+        },
+        {
+            "path": "biomes/meadow.biome.json"
+        },
+        {
+            "path": "biomes/mega_taiga.biome.json"
+        },
+        {
+            "path": "biomes/mesa_plateau_stone.biome.json"
+        },
+        {
+            "path": "biomes/pale_garden.biome.json"
+        },
+        {
+            "path": "biomes/redwood_taiga_mutated.biome.json"
+        },
+        {
+            "path": "biomes/savanna.biome.json"
+        },
+        {
+            "path": "biomes/swampland.biome.json"
+        },
+        {
+            "path": "biomes/taiga.biome.json"
+        },
+        {
+            "path": "biomes/warm_ocean.biome.json"
+        },
+        {
+            "path": "blocks/black_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/black_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/black_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/black_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/black_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/black_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/blue_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/blue_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/blue_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/blue_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/blue_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/blue_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/brown_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/brown_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/brown_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/brown_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/brown_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/brown_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/cyan_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/cyan_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/cyan_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/cyan_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/cyan_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/cyan_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/gray_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/gray_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/gray_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/gray_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/gray_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/gray_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/green_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/green_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/green_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/green_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/green_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/green_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/light_blue_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/light_blue_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/light_blue_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/light_blue_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/light_blue_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/light_blue_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/light_gray_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/light_gray_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/light_gray_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/light_gray_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/light_gray_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/light_gray_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/lime_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/lime_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/lime_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/lime_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/lime_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/lime_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/magenta_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/magenta_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/magenta_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/magenta_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/magenta_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/magenta_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/orange_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/orange_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/orange_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/orange_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/orange_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/orange_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/pink_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/pink_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/pink_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/pink_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/pink_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/pink_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/purple_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/purple_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/purple_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/purple_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/purple_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/purple_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/red_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/red_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/red_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/red_shrub.block.json"
+        },
+        {
+            "path": "blocks/red_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/red_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/red_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/shelf_mushroom_block.json"
+        },
+        {
+            "path": "blocks/white_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/white_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/white_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/white_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/white_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/white_wool_stairs.block.json"
+        },
+        {
+            "path": "blocks/yellow_concrete_double_slab.block.json"
+        },
+        {
+            "path": "blocks/yellow_concrete_slab.block.json"
+        },
+        {
+            "path": "blocks/yellow_concrete_stairs.block.json"
+        },
+        {
+            "path": "blocks/yellow_wool_double_slab.block.json"
+        },
+        {
+            "path": "blocks/yellow_wool_slab.block.json"
+        },
+        {
+            "path": "blocks/yellow_wool_stairs.block.json"
+        },
+        {
+            "path": "entities/armor_stand.json"
+        },
+        {
+            "path": "entities/arrow.json"
+        },
+        {
+            "path": "entities/axolotl.json"
+        },
+        {
+            "path": "entities/blaze.json"
+        },
+        {
+            "path": "entities/breeze.json"
+        },
+        {
+            "path": "entities/breeze_wind_charge_projectile.json"
+        },
+        {
+            "path": "entities/cat.json"
+        },
+        {
+            "path": "entities/cave_spider.json"
+        },
+        {
+            "path": "entities/chicken.json"
+        },
+        {
+            "path": "entities/creaking.json"
+        },
+        {
+            "path": "entities/cushion.json"
+        },
+        {
+            "path": "entities/dolphin.json"
+        },
+        {
+            "path": "entities/dragon_fireball.json"
+        },
+        {
+            "path": "entities/drowned.json"
+        },
+        {
+            "path": "entities/egg.json"
+        },
+        {
+            "path": "entities/elder_guardian.json"
+        },
+        {
+            "path": "entities/ender_dragon.json"
+        },
+        {
+            "path": "entities/ender_pearl.json"
+        },
+        {
+            "path": "entities/enderman.json"
+        },
+        {
+            "path": "entities/endermite.json"
+        },
+        {
+            "path": "entities/fireball.json"
+        },
+        {
+            "path": "entities/fireworks_rocket.json"
+        },
+        {
+            "path": "entities/fishing_hook.json"
+        },
+        {
+            "path": "entities/fox.json"
+        },
+        {
+            "path": "entities/frog.json"
+        },
+        {
+            "path": "entities/guardian.json"
+        },
+        {
+            "path": "entities/horse.json"
+        },
+        {
+            "path": "entities/husk.json"
+        },
+        {
+            "path": "entities/lingering_potion.json"
+        },
+        {
+            "path": "entities/llama_spit.json"
+        },
+        {
+            "path": "entities/magma_cube.json"
+        },
+        {
+            "path": "entities/nautilus.json"
+        },
+        {
+            "path": "entities/panda.json"
+        },
+        {
+            "path": "entities/pig.json"
+        },
+        {
+            "path": "entities/polar_bear.json"
+        },
+        {
+            "path": "entities/rabbit.json"
+        },
+        {
+            "path": "entities/shulker_bullet.json"
+        },
+        {
+            "path": "entities/silverfish.json"
+        },
+        {
+            "path": "entities/skeleton.json"
+        },
+        {
+            "path": "entities/small_fireball.json"
+        },
+        {
+            "path": "entities/snow_golem.json"
+        },
+        {
+            "path": "entities/snowball.json"
+        },
+        {
+            "path": "entities/spider.json"
+        },
+        {
+            "path": "entities/splash_potion.json"
+        },
+        {
+            "path": "entities/stray.json"
+        },
+        {
+            "path": "entities/strider.json"
+        },
+        {
+            "path": "entities/sulfur_cube.json"
+        },
+        {
+            "path": "entities/thrown_trident.json"
+        },
+        {
+            "path": "entities/wind_charge_projectile.json"
+        },
+        {
+            "path": "entities/wither.json"
+        },
+        {
+            "path": "entities/wither_skull.json"
+        },
+        {
+            "path": "entities/wither_skull_dangerous.json"
+        },
+        {
+            "path": "entities/wolf.json"
+        },
+        {
+            "path": "entities/xp_bottle.json"
+        },
+        {
+            "path": "entities/zombie.json"
+        },
+        {
+            "path": "entities/zombie_nautilus.json"
+        },
+        {
+            "path": "feature_rules/dappled_forest_after_surface_brown_mushroom_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/forest_first_foliage_feature.json"
+        },
+        {
+            "path": "feature_rules/forest_surface_trees_feature.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_bush_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_extra_brown_mushroom_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_extra_red_mushroom_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_firefly_bush_water_cluster.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_flowers_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_pumpkin_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/overworld_after_surface_reeds_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/scatter_red_shrub_bush_feature_rules.json"
+        },
+        {
+            "path": "feature_rules/scatter_tree_dappled_forest_feature_rules.json"
+        },
+        {
+            "path": "features/azalea_tree_feature.json"
+        },
+        {
+            "path": "features/birch_tree_feature.json"
+        },
+        {
+            "path": "features/cherry_tree_feature.json"
+        },
+        {
+            "path": "features/fallen_birch_tree_feature.json"
+        },
+        {
+            "path": "features/fallen_jungle_tree_feature.json"
+        },
+        {
+            "path": "features/fallen_oak_tree_feature.json"
+        },
+        {
+            "path": "features/fallen_poplar_tree_feature.json"
+        },
+        {
+            "path": "features/fallen_spruce_tree_feature.json"
+        },
+        {
+            "path": "features/fallen_super_birch_tree_feature.json"
+        },
+        {
+            "path": "features/fancy_oak_tree_feature.json"
+        },
+        {
+            "path": "features/jungle_bush_feature.json"
+        },
+        {
+            "path": "features/jungle_tree_feature.json"
+        },
+        {
+            "path": "features/mangrove_tree_feature.json"
+        },
+        {
+            "path": "features/mega_jungle_tree_feature.json"
+        },
+        {
+            "path": "features/mega_pine_tree_feature.json"
+        },
+        {
+            "path": "features/mega_spruce_tree_feature.json"
+        },
+        {
+            "path": "features/mountain_pine_tree_feature.json"
+        },
+        {
+            "path": "features/mountain_spruce_tree_feature.json"
+        },
+        {
+            "path": "features/oak_tree_feature.json"
+        },
+        {
+            "path": "features/oak_tree_with_vines_feature.json"
+        },
+        {
+            "path": "features/optional_shelf_mushroom_feature.json"
+        },
+        {
+            "path": "features/orange_poplar_tree_feature.json"
+        },
+        {
+            "path": "features/orange_poplar_tree_with_leaf_litter_feature.json"
+        },
+        {
+            "path": "features/pale_oak_tree_feature.json"
+        },
+        {
+            "path": "features/pine_tree_feature.json"
+        },
+        {
+            "path": "features/red_poplar_tree_feature.json"
+        },
+        {
+            "path": "features/red_poplar_tree_with_leaf_litter_feature.json"
+        },
+        {
+            "path": "features/red_shrub_single_block_feature.json"
+        },
+        {
+            "path": "features/roofed_tree_feature.json"
+        },
+        {
+            "path": "features/roofed_tree_with_vines_feature.json"
+        },
+        {
+            "path": "features/savanna_tree_feature.json"
+        },
+        {
+            "path": "features/scatter_red_shrub_bush_feature.json"
+        },
+        {
+            "path": "features/select_dappled_forest_fallen_tree_decoration.json"
+        },
+        {
+            "path": "features/select_poplar_tree_feature.json"
+        },
+        {
+            "path": "features/select_tree_dappled_forest_feature.json"
+        },
+        {
+            "path": "features/shelf_mushroom_feature.json"
+        },
+        {
+            "path": "features/spruce_tree_feature.json"
+        },
+        {
+            "path": "features/spruce_tree_with_vines_feature.json"
+        },
+        {
+            "path": "features/super_birch_tree_feature.json"
+        },
+        {
+            "path": "features/swamp_tree_feature.json"
+        },
+        {
+            "path": "features/tall_mangrove_tree_feature.json"
+        },
+        {
+            "path": "features/undecorated_jungle_tree_feature.json"
+        },
+        {
+            "path": "features/undecorated_jungle_tree_with_vines_feature.json"
+        },
+        {
+            "path": "features/yellow_poplar_tree_feature.json"
+        },
+        {
+            "path": "features/yellow_poplar_tree_with_leaf_litter_feature.json"
+        },
+        {
+            "path": "item_catalog/crafting_item_catalog.json"
+        },
+        {
+            "path": "items/red_shrub.json"
+        },
+        {
+            "path": "items/shelf_mushroom.json"
+        },
+        {
+            "path": "loot_tables/barrels/abandoned_camp_barrel.json"
+        },
+        {
+            "path": "loot_tables/blocks/black_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/black_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/black_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/black_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/black_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/black_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/blue_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/blue_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/blue_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/blue_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/blue_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/blue_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/brown_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/brown_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/brown_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/brown_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/brown_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/brown_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/cyan_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/cyan_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/cyan_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/cyan_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/cyan_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/cyan_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/gray_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/gray_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/gray_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/gray_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/gray_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/gray_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/green_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/green_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/green_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/green_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/green_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/green_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_blue_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_blue_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_blue_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_blue_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_blue_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_blue_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_gray_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_gray_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_gray_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_gray_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_gray_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/light_gray_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/lime_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/lime_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/lime_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/lime_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/lime_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/lime_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/magenta_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/magenta_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/magenta_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/magenta_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/magenta_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/magenta_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/orange_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/orange_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/orange_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/orange_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/orange_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/orange_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/pink_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/pink_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/pink_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/pink_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/pink_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/pink_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/purple_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/purple_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/purple_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/purple_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/purple_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/purple_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_shrub.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/red_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/shelf_mushroom_growth_0.json"
+        },
+        {
+            "path": "loot_tables/blocks/shelf_mushroom_growth_1.json"
+        },
+        {
+            "path": "loot_tables/blocks/white_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/white_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/white_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/white_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/white_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/white_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/yellow_concrete_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/yellow_concrete_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/yellow_concrete_stairs.json"
+        },
+        {
+            "path": "loot_tables/blocks/yellow_wool_double_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/yellow_wool_slab.json"
+        },
+        {
+            "path": "loot_tables/blocks/yellow_wool_stairs.json"
+        },
+        {
+            "path": "loot_tables/chests/abandoned_camp_common_chest.json"
+        },
+        {
+            "path": "loot_tables/chests/abandoned_camp_secret_chest.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "recipes/black_concrete_slab.json"
+        },
+        {
+            "path": "recipes/black_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/black_cushion.json"
+        },
+        {
+            "path": "recipes/black_wool_slab.json"
+        },
+        {
+            "path": "recipes/black_wool_stairs.json"
+        },
+        {
+            "path": "recipes/blue_concrete_slab.json"
+        },
+        {
+            "path": "recipes/blue_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/blue_cushion.json"
+        },
+        {
+            "path": "recipes/blue_wool_slab.json"
+        },
+        {
+            "path": "recipes/blue_wool_stairs.json"
+        },
+        {
+            "path": "recipes/brown_concrete_slab.json"
+        },
+        {
+            "path": "recipes/brown_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/brown_cushion.json"
+        },
+        {
+            "path": "recipes/brown_wool_slab.json"
+        },
+        {
+            "path": "recipes/brown_wool_stairs.json"
+        },
+        {
+            "path": "recipes/cyan_concrete_slab.json"
+        },
+        {
+            "path": "recipes/cyan_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/cyan_cushion.json"
+        },
+        {
+            "path": "recipes/cyan_wool_slab.json"
+        },
+        {
+            "path": "recipes/cyan_wool_stairs.json"
+        },
+        {
+            "path": "recipes/furnace_orange_poplar_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_red_poplar_leaves.json"
+        },
+        {
+            "path": "recipes/furnace_yellow_poplar_leaves.json"
+        },
+        {
+            "path": "recipes/gray_concrete_slab.json"
+        },
+        {
+            "path": "recipes/gray_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/gray_cushion.json"
+        },
+        {
+            "path": "recipes/gray_wool_slab.json"
+        },
+        {
+            "path": "recipes/gray_wool_stairs.json"
+        },
+        {
+            "path": "recipes/green_concrete_slab.json"
+        },
+        {
+            "path": "recipes/green_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/green_cushion.json"
+        },
+        {
+            "path": "recipes/green_wool_slab.json"
+        },
+        {
+            "path": "recipes/green_wool_stairs.json"
+        },
+        {
+            "path": "recipes/light_blue_concrete_slab.json"
+        },
+        {
+            "path": "recipes/light_blue_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/light_blue_cushion.json"
+        },
+        {
+            "path": "recipes/light_blue_wool_slab.json"
+        },
+        {
+            "path": "recipes/light_blue_wool_stairs.json"
+        },
+        {
+            "path": "recipes/light_gray_concrete_slab.json"
+        },
+        {
+            "path": "recipes/light_gray_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/light_gray_cushion.json"
+        },
+        {
+            "path": "recipes/light_gray_wool_slab.json"
+        },
+        {
+            "path": "recipes/light_gray_wool_stairs.json"
+        },
+        {
+            "path": "recipes/lime_concrete_slab.json"
+        },
+        {
+            "path": "recipes/lime_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/lime_cushion.json"
+        },
+        {
+            "path": "recipes/lime_wool_slab.json"
+        },
+        {
+            "path": "recipes/lime_wool_stairs.json"
+        },
+        {
+            "path": "recipes/magenta_concrete_slab.json"
+        },
+        {
+            "path": "recipes/magenta_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/magenta_cushion.json"
+        },
+        {
+            "path": "recipes/magenta_wool_slab.json"
+        },
+        {
+            "path": "recipes/magenta_wool_stairs.json"
+        },
+        {
+            "path": "recipes/mushroom_stew.json"
+        },
+        {
+            "path": "recipes/orange_concrete_slab.json"
+        },
+        {
+            "path": "recipes/orange_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/orange_cushion.json"
+        },
+        {
+            "path": "recipes/orange_wool_slab.json"
+        },
+        {
+            "path": "recipes/orange_wool_stairs.json"
+        },
+        {
+            "path": "recipes/pink_concrete_slab.json"
+        },
+        {
+            "path": "recipes/pink_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/pink_cushion.json"
+        },
+        {
+            "path": "recipes/pink_wool_slab.json"
+        },
+        {
+            "path": "recipes/pink_wool_stairs.json"
+        },
+        {
+            "path": "recipes/poplar_boat.json"
+        },
+        {
+            "path": "recipes/poplar_button.json"
+        },
+        {
+            "path": "recipes/poplar_chest_boat.json"
+        },
+        {
+            "path": "recipes/poplar_door.json"
+        },
+        {
+            "path": "recipes/poplar_fence.json"
+        },
+        {
+            "path": "recipes/poplar_fence_gate.json"
+        },
+        {
+            "path": "recipes/poplar_hanging_sign.json"
+        },
+        {
+            "path": "recipes/poplar_planks_from_log.json"
+        },
+        {
+            "path": "recipes/poplar_planks_from_stripped_log.json"
+        },
+        {
+            "path": "recipes/poplar_planks_from_stripped_wood.json"
+        },
+        {
+            "path": "recipes/poplar_planks_from_wood.json"
+        },
+        {
+            "path": "recipes/poplar_pressure_plate.json"
+        },
+        {
+            "path": "recipes/poplar_shelf_from_stripped_poplar_log.json"
+        },
+        {
+            "path": "recipes/poplar_sign.json"
+        },
+        {
+            "path": "recipes/poplar_slab.json"
+        },
+        {
+            "path": "recipes/poplar_stairs.json"
+        },
+        {
+            "path": "recipes/poplar_stripped_wood_from_stripped_log.json"
+        },
+        {
+            "path": "recipes/poplar_trapdoor.json"
+        },
+        {
+            "path": "recipes/poplar_wood_from_log.json"
+        },
+        {
+            "path": "recipes/purple_concrete_slab.json"
+        },
+        {
+            "path": "recipes/purple_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/purple_cushion.json"
+        },
+        {
+            "path": "recipes/purple_wool_slab.json"
+        },
+        {
+            "path": "recipes/purple_wool_stairs.json"
+        },
+        {
+            "path": "recipes/rabbit_stew_from_shelf_mushroom.json"
+        },
+        {
+            "path": "recipes/red_concrete_slab.json"
+        },
+        {
+            "path": "recipes/red_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/red_cushion.json"
+        },
+        {
+            "path": "recipes/red_wool_slab.json"
+        },
+        {
+            "path": "recipes/red_wool_stairs.json"
+        },
+        {
+            "path": "recipes/stonecutter_black_concrete_slab_from_black_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_black_concrete_stairs_from_black_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_blue_concrete_slab_from_blue_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_blue_concrete_stairs_from_blue_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_brown_concrete_slab_from_brown_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_brown_concrete_stairs_from_brown_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_cyan_concrete_slab_from_cyan_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_cyan_concrete_stairs_from_cyan_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_gray_concrete_slab_from_gray_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_gray_concrete_stairs_from_gray_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_green_concrete_slab_from_green_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_green_concrete_stairs_from_green_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_light_blue_concrete_slab_from_light_blue_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_light_blue_concrete_stairs_from_light_blue_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_light_gray_concrete_slab_from_light_gray_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_light_gray_concrete_stairs_from_light_gray_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_lime_concrete_slab_from_lime_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_lime_concrete_stairs_from_lime_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_magenta_concrete_slab_from_magenta_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_magenta_concrete_stairs_from_magenta_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_orange_concrete_slab_from_orange_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_orange_concrete_stairs_from_orange_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_pink_concrete_slab_from_pink_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_pink_concrete_stairs_from_pink_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_purple_concrete_slab_from_purple_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_purple_concrete_stairs_from_purple_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_red_concrete_slab_from_red_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_red_concrete_stairs_from_red_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_white_concrete_slab_from_white_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_white_concrete_stairs_from_white_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_yellow_concrete_slab_from_yellow_concrete.json"
+        },
+        {
+            "path": "recipes/stonecutter_yellow_concrete_stairs_from_yellow_concrete.json"
+        },
+        {
+            "path": "recipes/straw_bed.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_allium.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_azure_bluet.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_blue_orchid.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_closed_eyeblossom.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_cornflower.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_dandelion.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_golden_dandelion.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_lily_of_the_valley.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_open_eyeblossom.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_oxeye_daisy.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_poppy.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_torchflower.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_tulip_orange.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_tulip_pink.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_tulip_red.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_tulip_white.json"
+        },
+        {
+            "path": "recipes/suspicious_stew_from_wither_rose.json"
+        },
+        {
+            "path": "recipes/white_concrete_slab.json"
+        },
+        {
+            "path": "recipes/white_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/white_cushion.json"
+        },
+        {
+            "path": "recipes/white_wool_slab.json"
+        },
+        {
+            "path": "recipes/white_wool_stairs.json"
+        },
+        {
+            "path": "recipes/yellow_concrete_slab.json"
+        },
+        {
+            "path": "recipes/yellow_concrete_stairs.json"
+        },
+        {
+            "path": "recipes/yellow_cushion.json"
+        },
+        {
+            "path": "recipes/yellow_wool_slab.json"
+        },
+        {
+            "path": "recipes/yellow_wool_stairs.json"
+        },
+        {
+            "path": "spawn_rules/bat.json"
+        },
+        {
+            "path": "spawn_rules/fox.json"
+        },
+        {
+            "path": "spawn_rules/rabbit.json"
+        },
+        {
+            "path": "spawn_rules/wolf.json"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/bamboo_jungle/campsite_bamboo_jungle_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/bamboo_jungle/campsite_bamboo_jungle_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/bamboo_jungle/campsite_bamboo_jungle_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/bamboo_jungle/campsite_bamboo_jungle_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/birch_forest/campsite_birch_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/birch_forest/campsite_birch_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/birch_forest/campsite_birch_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/birch_forest/campsite_birch_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/cherry_grove/campsite_cherry_grove_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/cherry_grove/campsite_cherry_grove_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/cherry_grove/campsite_cherry_grove_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/cherry_grove/campsite_cherry_grove_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/dappled_forest/campsite_dappled_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/dappled_forest/campsite_dappled_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/dappled_forest/campsite_dappled_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/dappled_forest/campsite_dappled_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_11.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_12.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_13.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_14.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_15.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_barrel_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_11.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_12.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_13.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_14.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_15.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_chest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_11.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_12.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_13.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_14.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_15.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/default/campsite_default_special_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/flower_forest/campsite_flower_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/flower_forest/campsite_flower_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/flower_forest/campsite_flower_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/flower_forest/campsite_flower_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/forest/campsite_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/forest/campsite_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/forest/campsite_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/forest/campsite_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/meadow/campsite_meadow_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/meadow/campsite_meadow_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/meadow/campsite_meadow_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/meadow/campsite_meadow_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_birch_forest/campsite_old_growth_birch_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_birch_forest/campsite_old_growth_birch_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_birch_forest/campsite_old_growth_birch_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_birch_forest/campsite_old_growth_birch_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_pine_taiga/campsite_old_growth_pine_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_pine_taiga/campsite_old_growth_pine_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_pine_taiga/campsite_old_growth_pine_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_pine_taiga/campsite_old_growth_pine_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_spruce_taiga/campsite_old_growth_spruce_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_spruce_taiga/campsite_old_growth_spruce_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_spruce_taiga/campsite_old_growth_spruce_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/old_growth_spruce_taiga/campsite_old_growth_spruce_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/pale_garden/campsite_pale_garden_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/pale_garden/campsite_pale_garden_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/pale_garden/campsite_pale_garden_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/pale_garden/campsite_pale_garden_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/savanna/campsite_savanna_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/savanna/campsite_savanna_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/savanna/campsite_savanna_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/savanna/campsite_savanna_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/snowy_taiga/campsite_snowy_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/snowy_taiga/campsite_snowy_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/snowy_taiga/campsite_snowy_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/snowy_taiga/campsite_snowy_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/sparse_jungle/campsite_sparse_jungle_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/sparse_jungle/campsite_sparse_jungle_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/sparse_jungle/campsite_sparse_jungle_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/sparse_jungle/campsite_sparse_jungle_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/swamp/campsite_swamp_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/swamp/campsite_swamp_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/swamp/campsite_swamp_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/swamp/campsite_swamp_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/taiga/campsite_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/taiga/campsite_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/taiga/campsite_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/taiga/campsite_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/windswept_forest/campsite_windswept_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/windswept_forest/campsite_windswept_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/windswept_forest/campsite_windswept_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/windswept_forest/campsite_windswept_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/wooded_badlands/campsite_wooded_badlands_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/wooded_badlands/campsite_wooded_badlands_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/wooded_badlands/campsite_wooded_badlands_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/camp/wooded_badlands/campsite_wooded_badlands_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/bamboo_jungle/tent_bamboo_jungle_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/birch_forest/tent_birch_forest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/cherry_grove/tent_cherry_grove_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/dappled_forest/tent_dappled_forest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/flower_forest/tent_flower_forest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/forest/tent_forest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/meadow/tent_meadow_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_birch_forest/tent_old_growth_birch_forest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_pine_taiga/tent_old_growth_pine_taiga_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/old_growth_spruce_taiga/tent_old_growth_spruce_taiga_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/pale_garden/tent_pale_garden_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/savanna/tent_savanna_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/snowy_taiga/tent_snowy_taiga_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/sparse_jungle/tent_sparse_jungle_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/swamp/tent_swamp_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/taiga/tent_taiga_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/windswept_forest/tent_windswept_forest_9.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_1.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_10.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_2.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_3.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_4.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_5.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_6.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_7.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_8.nbt"
+        },
+        {
+            "path": "structures/abandoned_camp/tent/wooded_badlands/tent_wooded_badlands_9.nbt"
+        },
+        {
+            "path": "trading/economy_trades/wandering_trader_trades.json"
+        },
+        {
+            "path": "worldgen/structure_sets/abandoned_camp.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_bamboo_jungle.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_birch_forest.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_birch_forest_mutated.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_cherry_grove.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_cold_taiga.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_dappled_forest.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_extreme_hills_plus_trees.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_flower_forest.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_forest.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_jungle_edge.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_meadow.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_mega_taiga.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_mesa_plateau_stone.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_pale_garden.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_redwood_taiga_mutated.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_savanna.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_swampland.json"
+        },
+        {
+            "path": "worldgen/structures/abandoned_camp_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_bamboo_jungle.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_birch_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_birch_forest_mutated.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_cherry_grove.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_cold_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_dappled_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_extreme_hills_plus_trees.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_flower_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_jungle_edge.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_meadow.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_mega_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_mesa_plateau_stone.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_pale_garden.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_redwood_taiga_mutated.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_savanna.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_swampland.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/camp_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_bamboo_jungle.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_birch_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_birch_forest_mutated.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_cherry_grove.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_cold_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_dappled_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_extreme_hills_plus_trees.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_flower_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_forest.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_jungle_edge.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_meadow.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_mega_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_mesa_plateau_stone.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_pale_garden.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_redwood_taiga_mutated.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_savanna.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_swampland.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/tent_taiga.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/acacia.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/bamboo.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/birch.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/birch_bees.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/cherry.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/cherry_bees.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/fancy_oak.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/fancy_oak_bees.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/jungle.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/mega_jungle.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/mega_pine.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/oak.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/orange_poplar.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/pale_oak.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/pine.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/red_poplar.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/spruce.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/spruce_on_snow.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/super_birch_bees.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/thick_spruce.json"
+        },
+        {
+            "path": "worldgen/template_pools/abandoned_camp/trees/yellow_poplar.json"
+        }
+    ]
+}

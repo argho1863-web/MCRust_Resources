@@ -1,0 +1,226 @@
+{
+  //================================================================
+  "low": {
+    "cascades": [
+      [
+        {
+          "bias": 0.000275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 1800,
+          "pcf_width": 4,
+          "range": 0.25,
+          "resolution": 2048,
+          "slope_bias": 0.00001,
+          "update_frequency": 1,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00150,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 2,
+          "range": 1,
+          "resolution": 1024,
+          "slope_bias": 0.00008,
+          "update_frequency": 1,
+          "update_offset": 0
+        }
+      ]
+    ],
+    "normal_offset_strength": 0.065,
+    "shadow_range_near": 0.025,
+    "max_shadow_frustum_radius": 0.0,
+    "max_shadow_chunk_render_distance": 8,
+    "cloud_shadow_contribution": 0.4,
+    "cloud_shadow_pcf_width": 2.0,
+    "cloud_shadow_quantization_steps": 7200,
+    "sun_shadows": true,
+    "moon_shadows": true,
+    "cloud_shadows": true
+  },
+  //================================================================
+  "medium": {
+    "cascades": [
+      [
+        {
+          "bias": 0.000275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 1800,
+          "pcf_width": 4,
+          "range": 0.25,
+          "resolution": 2048,
+          "slope_bias": 0.00001,
+          "update_frequency": 1,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00150,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 2,
+          "range": 0.5,
+          "resolution": 1024,
+          "slope_bias": 0.00008,
+          "update_frequency": 2,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 2,
+          "range": 1,
+          "resolution": 512,
+          "slope_bias": 0.00008,
+          "update_frequency": 2,
+          "update_offset": 1
+        }
+      ]
+    ],
+    "normal_offset_strength": 0.065,
+    "shadow_range_near": 0.025,
+    "max_shadow_frustum_radius": 0.0,
+    "max_shadow_chunk_render_distance": 8,
+    "cloud_shadow_contribution": 0.4,
+    "cloud_shadow_pcf_width": 2.0,
+    "cloud_shadow_quantization_steps": 7200,
+    "sun_shadows": true,
+    "moon_shadows": true,
+    "cloud_shadows": true
+  },
+  //================================================================
+  "high": {
+    "cascades": [
+      [
+        {
+          "bias": 0.000275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 1800,
+          "pcf_width": 8,
+          "range": 0.1666,
+          "resolution": 2048,
+          "slope_bias": 0.00001,
+          "update_frequency": 1,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00150,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 8,
+          "range": 0.3333,
+          "resolution": 2048,
+          "slope_bias": 0.00004,
+          "update_frequency": 1,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 4,
+          "range": 0.5,
+          "resolution": 1024,
+          "slope_bias": 0.00004,
+          "update_frequency": 2,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00300,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 4,
+          "range": 1,
+          "resolution": 1024,
+          "slope_bias": 0.00006,
+          "update_frequency": 2,
+          "update_offset": 1
+        }
+      ]
+    ],
+    "normal_offset_strength": 0.065,
+    "shadow_range_near": 0.025,
+    "max_shadow_frustum_radius": 0.0,
+    "max_shadow_chunk_render_distance": 8,
+    "cloud_shadow_contribution": 0.4,
+    "cloud_shadow_pcf_width": 4.0,
+    "cloud_shadow_quantization_steps": 7200,
+    "sun_shadows": true,
+    "moon_shadows": true,
+    "cloud_shadows": true
+  },
+  //================================================================
+  "ultra": {
+    "cascades": [
+      [
+        {
+          "bias": 0.000275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 1800,
+          "pcf_width": 16,
+          "range": 0.1666,
+          "resolution": 2048,
+          "slope_bias": 0.00001,
+          "update_frequency": 1,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00150,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 8,
+          "range": 0.3333,
+          "resolution": 2048,
+          "slope_bias": 0.00002,
+          "update_frequency": 1,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00275,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 4,
+          "range": 0.5,
+          "resolution": 2048,
+          "slope_bias": 0.00004,
+          "update_frequency": 2,
+          "update_offset": 0
+        },
+        {
+          "bias": 0.00300,
+          "has_dynamic_geometry": true,
+          "has_static_geometry": true,
+          "light_quantization_steps": 900,
+          "pcf_width": 4,
+          "range": 1,
+          "resolution": 2048,
+          "slope_bias": 0.00006,
+          "update_frequency": 2,
+          "update_offset": 1
+        }
+      ]
+    ],
+    "normal_offset_strength": 0.065,
+    "shadow_range_near": 0.025,
+    "max_shadow_frustum_radius": 0.0,
+    "max_shadow_chunk_render_distance": 8,
+    "cloud_shadow_contribution": 0.4,
+    "cloud_shadow_pcf_width": 16.0,
+    "cloud_shadow_quantization_steps": 7200,
+    "sun_shadows": true,
+    "moon_shadows": true,
+    "cloud_shadows": true
+  }
+}

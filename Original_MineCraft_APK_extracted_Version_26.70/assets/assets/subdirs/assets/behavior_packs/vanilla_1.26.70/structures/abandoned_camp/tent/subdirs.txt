@@ -1,0 +1,6 @@
+cherry_grove
+dappled_forest
+savanna
+snowy_taiga
+taiga
+windswept_forest

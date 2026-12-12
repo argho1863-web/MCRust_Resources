@@ -1,0 +1,10 @@
+{
+    "content": [
+        {
+            "path": "entities/balloon.json"
+        },
+        {
+            "path": "manifest.json"
+        }
+    ]
+}

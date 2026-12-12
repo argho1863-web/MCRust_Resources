@@ -1,0 +1,1 @@
+{"routes":[{"fileName":"/hbui/gameplay-react.html","scope":["in-game"],"defaultRoute":"/gameplay/block-actors/chest","supportedRoutes":[{"route":"/gameplay/block-actors/:id","transition":"RouteInstantTransition","modes":["gameplay-grid-gamepad"]},{"route":"/gameplay/inventory","transition":"RouteInstantTransition","modes":["gameplay-grid-gamepad"]}]}]}

@@ -1,0 +1,13 @@
+{
+    "content": [
+        {
+            "path": "entities/comment_entity.json"
+        },
+        {
+            "path": "items/comment.json"
+        },
+        {
+            "path": "manifest.json"
+        }
+    ]
+}

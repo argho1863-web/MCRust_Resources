@@ -1,0 +1,121 @@
+{
+  "ios": {
+    "tiers": {
+      "2": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": false,
+            "clouds": "low",
+            "default_deferred_distance": 4,
+            "block_lights": "low",
+            "reflections": "low",
+            "shadows": "low",
+            "target_frame_rate": 60,
+            "target_resolution": "480p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "low",
+            "default_deferred_distance": 6,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_frame_rate": 30,
+            "target_resolution": "480p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "3": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": false,
+            "default_deferred_distance": 6,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_frame_rate": 60,
+            "target_resolution": "480p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "default_deferred_distance": 6,
+            "block_lights": "low",
+            "reflections": "high",
+            "shadows": "high",
+            "target_frame_rate": 30,
+            "target_resolution": "720p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "high",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "4": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "medium",
+            "default_deferred_distance": 6,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_frame_rate": 60,
+            "target_resolution": "540p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 8,
+            "block_lights": "low",
+            "reflections": "ultra",
+            "shadows": "high",
+            "target_frame_rate": 30,
+            "target_resolution": "720p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "high",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ]
+    },
+    "shadow_config": {
+      "file": "shadow_configuration.ios.json"
+    },
+    "volumetric_fog_config": {
+      "file": "volumetric_fog_configuration.ios.json"
+    },
+    "block_light_config": {
+      "file": "block_light_configuration.ios.json"
+    },
+    "reflection_config": {
+      "file": "reflection_configuration.ios.json"
+    },
+    "render_distance_config": {
+      "file":  "render_distance_configuration.ios.json"
+    }
+  }
+}

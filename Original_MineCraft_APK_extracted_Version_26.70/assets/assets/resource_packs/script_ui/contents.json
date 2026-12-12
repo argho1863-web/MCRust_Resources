@@ -1,0 +1,16 @@
+{
+    "content": [
+        {
+            "path": "ddui/root/custom_form.json"
+        },
+        {
+            "path": "ddui/root/mc_custom_form.json"
+        },
+        {
+            "path": "ddui/root/message_box.json"
+        },
+        {
+            "path": "manifest.json"
+        }
+    ]
+}

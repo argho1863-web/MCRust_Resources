@@ -1,0 +1,14 @@
+<!-- Copyright (c) Mojang AB. All rights reserved. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges" preserveAspectRatio="none">
+	<rect width="32" height="32" fill="#f2f2f2" />
+	<rect x="4" width="24" height="4" fill="#e43d30" />
+	<rect x="4" y="28" width="24" height="4" fill="#2474d2" />
+	<rect y="4" width="4" height="24" fill="#ed8a12" />
+	<rect x="28" y="4" width="4" height="24" fill="#17a05e" />
+	<rect width="4" height="4" fill="#202020" />
+	<rect x="28" width="4" height="4" fill="#f0d430" />
+	<rect y="28" width="4" height="4" fill="#7a36c7" />
+	<rect x="28" y="28" width="4" height="4" fill="#ffffff" />
+	<rect x="13" y="13" width="6" height="6" fill="#202020" />
+	<rect x="15" y="15" width="2" height="2" fill="#ffffff" />
+</svg>

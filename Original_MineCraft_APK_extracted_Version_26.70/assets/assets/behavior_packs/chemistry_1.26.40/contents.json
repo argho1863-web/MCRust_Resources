@@ -1,0 +1,34 @@
+{
+    "content": [
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "recipes/reducer_chiseled_cinnabar.json"
+        },
+        {
+            "path": "recipes/reducer_chiseled_sulfur.json"
+        },
+        {
+            "path": "recipes/reducer_cinnabar.json"
+        },
+        {
+            "path": "recipes/reducer_cinnabar_bricks.json"
+        },
+        {
+            "path": "recipes/reducer_polished_cinnabar.json"
+        },
+        {
+            "path": "recipes/reducer_polished_sulfur.json"
+        },
+        {
+            "path": "recipes/reducer_potent_sulfur.json"
+        },
+        {
+            "path": "recipes/reducer_sulfur.json"
+        },
+        {
+            "path": "recipes/reducer_sulfur_bricks.json"
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+  "xboxSeriesS": {
+    "tiers": {
+      "Xbox_Series_S": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "low",
+            "target_resolution": "1440p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": true
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 16,
+            "block_lights": "low",
+            "reflections": "high",
+            "shadows": "high",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": true
+          }
+        }
+      ]
+    },
+    "block_light_config": {
+      "file": "block_light_configuration.xboxSeriesS.json"
+    },
+    "reflection_config": {
+      "file": "reflection_configuration.xboxSeriesS.json"
+    },
+    "render_distance_config": {
+      "file": "render_distance_configuration.xboxSeriesS.json"
+    },
+    "shadow_config": {
+      "file": "shadow_configuration.xboxSeriesS.json"
+    },
+    "volumetric_fog_config": {
+      "file": "volumetric_fog_configuration.xboxSeriesS.json"
+    }
+  }
+}

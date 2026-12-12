@@ -1,0 +1,943 @@
+{
+    "content": [
+        {
+            "path": "biomes/dappled_forest.client_biome.json"
+        },
+        {
+            "path": "block_culling/shelf_mushroom_large.culling.json"
+        },
+        {
+            "path": "block_culling/shelf_mushroom_small.culling.json"
+        },
+        {
+            "path": "block_culling/straw_bed_foot.culling.json"
+        },
+        {
+            "path": "block_culling/straw_bed_head.culling.json"
+        },
+        {
+            "path": "blocks.json"
+        },
+        {
+            "path": "entity/boat.entity.json"
+        },
+        {
+            "path": "entity/chest_boat.entity.json"
+        },
+        {
+            "path": "entity/cushion.entity.json"
+        },
+        {
+            "path": "fogs/dappled_forest_fog_setting.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "models/blocks/shelf_mushroom_large.geo.json"
+        },
+        {
+            "path": "models/blocks/shelf_mushroom_small.geo.json"
+        },
+        {
+            "path": "models/blocks/straw_bed_foot.geo.json"
+        },
+        {
+            "path": "models/blocks/straw_bed_head.geo.json"
+        },
+        {
+            "path": "models/entity/cushion.geo.json"
+        },
+        {
+            "path": "particles/basic_bubble.json"
+        },
+        {
+            "path": "particles/breaking_item_icon.json"
+        },
+        {
+            "path": "particles/breaking_item_terrain.json"
+        },
+        {
+            "path": "particles/explosion_eyeofender_death.json"
+        },
+        {
+            "path": "particles/explosion_level.json"
+        },
+        {
+            "path": "particles/mob_block_spawn.json"
+        },
+        {
+            "path": "particles/orange_poplar_leaves_particle.json"
+        },
+        {
+            "path": "particles/red_poplar_leaves_particle.json"
+        },
+        {
+            "path": "particles/smash_ground_particle.json"
+        },
+        {
+            "path": "particles/smash_ground_particle_center.json"
+        },
+        {
+            "path": "particles/splashpotionspell.json"
+        },
+        {
+            "path": "particles/trial_omen_single.json"
+        },
+        {
+            "path": "particles/vibration_signal.json"
+        },
+        {
+            "path": "particles/water_evaporation_actor.json"
+        },
+        {
+            "path": "particles/yellow_poplar_leaves_particle.json"
+        },
+        {
+            "path": "render_controllers/cushion.render_controllers.json"
+        },
+        {
+            "path": "sounds.json"
+        },
+        {
+            "path": "sounds/sound_definitions.json"
+        },
+        {
+            "path": "textures/blocks/hay_block_side.png"
+        },
+        {
+            "path": "textures/blocks/hay_block_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/hay_block_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/orange_poplar_leaves.png"
+        },
+        {
+            "path": "textures/blocks/orange_poplar_leaves.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/orange_poplar_leaves_mers.tga"
+        },
+        {
+            "path": "textures/blocks/orange_poplar_leaves_opaque.png"
+        },
+        {
+            "path": "textures/blocks/orange_poplar_leaves_opaque.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/orange_poplar_leaves_opaque_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_door_bottom.png"
+        },
+        {
+            "path": "textures/blocks/poplar_door_bottom.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_door_bottom_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_door_top.png"
+        },
+        {
+            "path": "textures/blocks/poplar_door_top.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_door_top_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_log_side.png"
+        },
+        {
+            "path": "textures/blocks/poplar_log_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_log_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_log_top.png"
+        },
+        {
+            "path": "textures/blocks/poplar_log_top.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_log_top_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_planks.png"
+        },
+        {
+            "path": "textures/blocks/poplar_planks.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_planks_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_sapling.png"
+        },
+        {
+            "path": "textures/blocks/poplar_sapling.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_sapling_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_shelf.png"
+        },
+        {
+            "path": "textures/blocks/poplar_shelf.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_shelf_mers.tga"
+        },
+        {
+            "path": "textures/blocks/poplar_trapdoor.png"
+        },
+        {
+            "path": "textures/blocks/poplar_trapdoor.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/poplar_trapdoor_mers.tga"
+        },
+        {
+            "path": "textures/blocks/red_poplar_leaves.png"
+        },
+        {
+            "path": "textures/blocks/red_poplar_leaves.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/red_poplar_leaves_mers.tga"
+        },
+        {
+            "path": "textures/blocks/red_poplar_leaves_opaque.png"
+        },
+        {
+            "path": "textures/blocks/red_poplar_leaves_opaque.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/red_poplar_leaves_opaque_mers.tga"
+        },
+        {
+            "path": "textures/blocks/red_shrub.png"
+        },
+        {
+            "path": "textures/blocks/red_shrub.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/red_shrub_mers.tga"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_large.png"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_large.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_large_mers.tga"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_small.png"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_small.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_small_mers.tga"
+        },
+        {
+            "path": "textures/blocks/spruce_shelf.png"
+        },
+        {
+            "path": "textures/blocks/spruce_shelf.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/spruce_shelf_mers.tga"
+        },
+        {
+            "path": "textures/blocks/straw_bed.png"
+        },
+        {
+            "path": "textures/blocks/straw_bed.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/straw_bed_mers.tga"
+        },
+        {
+            "path": "textures/blocks/straw_bed_particle_mers.tga"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_log_side.png"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_log_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_log_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_log_top.png"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_log_top.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_log_top_mers.tga"
+        },
+        {
+            "path": "textures/blocks/stripped_poplar_side_log.png"
+        },
+        {
+            "path": "textures/blocks/yellow_poplar_leaves.png"
+        },
+        {
+            "path": "textures/blocks/yellow_poplar_leaves.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/yellow_poplar_leaves_mers.tga"
+        },
+        {
+            "path": "textures/blocks/yellow_poplar_leaves_opaque.png"
+        },
+        {
+            "path": "textures/blocks/yellow_poplar_leaves_opaque.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/yellow_poplar_leaves_opaque_mers.tga"
+        },
+        {
+            "path": "textures/entity/boat/chest_boat_poplar.png"
+        },
+        {
+            "path": "textures/entity/boat/chest_boat_poplar.texture_set.json"
+        },
+        {
+            "path": "textures/entity/boat/chest_boat_poplar_mers.tga"
+        },
+        {
+            "path": "textures/entity/boat/poplar_boat.png"
+        },
+        {
+            "path": "textures/entity/boat/poplar_boat.texture_set.json"
+        },
+        {
+            "path": "textures/entity/boat/poplar_boat_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/black_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/black_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/black_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/blue_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/blue_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/blue_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/brown_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/brown_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/brown_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/cyan_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/cyan_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/cyan_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/gray_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/gray_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/gray_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/green_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/green_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/green_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/light_blue_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/light_blue_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/light_blue_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/light_gray_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/light_gray_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/light_gray_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/lime_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/lime_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/lime_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/magenta_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/magenta_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/magenta_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/orange_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/orange_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/orange_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/pink_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/pink_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/pink_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/purple_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/purple_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/purple_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/red_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/red_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/red_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/white_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/white_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/white_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/cushion/yellow_cushion.png"
+        },
+        {
+            "path": "textures/entity/cushion/yellow_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/entity/cushion/yellow_cushion_mers.tga"
+        },
+        {
+            "path": "textures/entity/poplar_hanging_sign.png"
+        },
+        {
+            "path": "textures/entity/poplar_hanging_sign.texture_set.json"
+        },
+        {
+            "path": "textures/entity/poplar_hanging_sign_mers.tga"
+        },
+        {
+            "path": "textures/entity/poplar_sign.png"
+        },
+        {
+            "path": "textures/entity/poplar_sign.texture_set.json"
+        },
+        {
+            "path": "textures/entity/poplar_sign_mers.tga"
+        },
+        {
+            "path": "textures/item_texture.json"
+        },
+        {
+            "path": "textures/items/black_cushion.png"
+        },
+        {
+            "path": "textures/items/black_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/black_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/blue_cushion.png"
+        },
+        {
+            "path": "textures/items/blue_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/blue_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/brown_cushion.png"
+        },
+        {
+            "path": "textures/items/brown_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/brown_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/cyan_cushion.png"
+        },
+        {
+            "path": "textures/items/cyan_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/cyan_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/gray_cushion.png"
+        },
+        {
+            "path": "textures/items/gray_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/gray_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/green_cushion.png"
+        },
+        {
+            "path": "textures/items/green_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/green_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/light_blue_cushion.png"
+        },
+        {
+            "path": "textures/items/light_blue_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/light_blue_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/light_gray_cushion.png"
+        },
+        {
+            "path": "textures/items/light_gray_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/light_gray_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/lime_cushion.png"
+        },
+        {
+            "path": "textures/items/lime_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/lime_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/magenta_cushion.png"
+        },
+        {
+            "path": "textures/items/magenta_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/magenta_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/map_abandoned_campsite.png"
+        },
+        {
+            "path": "textures/items/map_abandoned_campsite.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_abandoned_campsite_mers.tga"
+        },
+        {
+            "path": "textures/items/map_ancient_city.png"
+        },
+        {
+            "path": "textures/items/map_ancient_city.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_ancient_city_mers.tga"
+        },
+        {
+            "path": "textures/items/map_desert_pyramid.png"
+        },
+        {
+            "path": "textures/items/map_desert_pyramid.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_desert_pyramid_mers.tga"
+        },
+        {
+            "path": "textures/items/map_desert_village.png"
+        },
+        {
+            "path": "textures/items/map_desert_village.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_desert_village_mers.tga"
+        },
+        {
+            "path": "textures/items/map_empty.png"
+        },
+        {
+            "path": "textures/items/map_empty.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_empty_mers.tga"
+        },
+        {
+            "path": "textures/items/map_filled.png"
+        },
+        {
+            "path": "textures/items/map_filled.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_filled_mers.tga"
+        },
+        {
+            "path": "textures/items/map_jungle_temple.png"
+        },
+        {
+            "path": "textures/items/map_jungle_temple.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_jungle_temple_mers.tga"
+        },
+        {
+            "path": "textures/items/map_locked.png"
+        },
+        {
+            "path": "textures/items/map_locked.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_locked_mers.tga"
+        },
+        {
+            "path": "textures/items/map_mansion.png"
+        },
+        {
+            "path": "textures/items/map_mansion.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_mansion_mers.tga"
+        },
+        {
+            "path": "textures/items/map_mineshaft.png"
+        },
+        {
+            "path": "textures/items/map_mineshaft.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_mineshaft_mers.tga"
+        },
+        {
+            "path": "textures/items/map_monument.png"
+        },
+        {
+            "path": "textures/items/map_monument.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_monument_mers.tga"
+        },
+        {
+            "path": "textures/items/map_nautilus.png"
+        },
+        {
+            "path": "textures/items/map_nautilus.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_nautilus_mers.tga"
+        },
+        {
+            "path": "textures/items/map_plains_village.png"
+        },
+        {
+            "path": "textures/items/map_plains_village.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_plains_village_mers.tga"
+        },
+        {
+            "path": "textures/items/map_savanna_village.png"
+        },
+        {
+            "path": "textures/items/map_savanna_village.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_savanna_village_mers.tga"
+        },
+        {
+            "path": "textures/items/map_snowy_village.png"
+        },
+        {
+            "path": "textures/items/map_snowy_village.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_snowy_village_mers.tga"
+        },
+        {
+            "path": "textures/items/map_swamp_hut.png"
+        },
+        {
+            "path": "textures/items/map_swamp_hut.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_swamp_hut_mers.tga"
+        },
+        {
+            "path": "textures/items/map_taiga_village.png"
+        },
+        {
+            "path": "textures/items/map_taiga_village.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_taiga_village_mers.tga"
+        },
+        {
+            "path": "textures/items/map_trial_chambers.png"
+        },
+        {
+            "path": "textures/items/map_trial_chambers.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_trial_chambers_mers.tga"
+        },
+        {
+            "path": "textures/items/map_warm_ocean_ruins.png"
+        },
+        {
+            "path": "textures/items/map_warm_ocean_ruins.texture_set.json"
+        },
+        {
+            "path": "textures/items/map_warm_ocean_ruins_mers.tga"
+        },
+        {
+            "path": "textures/items/orange_cushion.png"
+        },
+        {
+            "path": "textures/items/orange_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/orange_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/pink_cushion.png"
+        },
+        {
+            "path": "textures/items/pink_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/pink_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/poplar_boat.png"
+        },
+        {
+            "path": "textures/items/poplar_boat.texture_set.json"
+        },
+        {
+            "path": "textures/items/poplar_boat_mers.tga"
+        },
+        {
+            "path": "textures/items/poplar_chest_boat.png"
+        },
+        {
+            "path": "textures/items/poplar_chest_boat.texture_set.json"
+        },
+        {
+            "path": "textures/items/poplar_chest_boat_mers.tga"
+        },
+        {
+            "path": "textures/items/poplar_door.png"
+        },
+        {
+            "path": "textures/items/poplar_door.texture_set.json"
+        },
+        {
+            "path": "textures/items/poplar_door_mers.tga"
+        },
+        {
+            "path": "textures/items/poplar_hanging_sign.png"
+        },
+        {
+            "path": "textures/items/poplar_hanging_sign.texture_set.json"
+        },
+        {
+            "path": "textures/items/poplar_hanging_sign_mers.tga"
+        },
+        {
+            "path": "textures/items/poplar_sign.png"
+        },
+        {
+            "path": "textures/items/poplar_sign.texture_set.json"
+        },
+        {
+            "path": "textures/items/poplar_sign_mers.tga"
+        },
+        {
+            "path": "textures/items/purple_cushion.png"
+        },
+        {
+            "path": "textures/items/purple_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/purple_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/red_cushion.png"
+        },
+        {
+            "path": "textures/items/red_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/red_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/spawn_egg_sulfur_cube.png"
+        },
+        {
+            "path": "textures/items/spawn_egg_sulfur_cube.texture_set.json"
+        },
+        {
+            "path": "textures/items/spawn_egg_sulfur_cube_mers.tga"
+        },
+        {
+            "path": "textures/items/straw_bed.png"
+        },
+        {
+            "path": "textures/items/straw_bed.texture_set.json"
+        },
+        {
+            "path": "textures/items/straw_bed_mers.tga"
+        },
+        {
+            "path": "textures/items/white_cushion.png"
+        },
+        {
+            "path": "textures/items/white_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/white_cushion_mers.tga"
+        },
+        {
+            "path": "textures/items/yellow_cushion.png"
+        },
+        {
+            "path": "textures/items/yellow_cushion.texture_set.json"
+        },
+        {
+            "path": "textures/items/yellow_cushion_mers.tga"
+        },
+        {
+            "path": "textures/map/abandoned_camp.png"
+        },
+        {
+            "path": "textures/map/ancient_city.png"
+        },
+        {
+            "path": "textures/map/desert_pyramid.png"
+        },
+        {
+            "path": "textures/map/map_icons.png"
+        },
+        {
+            "path": "textures/map/mineshaft.png"
+        },
+        {
+            "path": "textures/map/warm_ocean_ruins.png"
+        },
+        {
+            "path": "textures/misc/nausea.png"
+        },
+        {
+            "path": "textures/particle/orange_poplar_leaves_atlas.png"
+        },
+        {
+            "path": "textures/particle/orange_poplar_leaves_atlas.texture_set.json"
+        },
+        {
+            "path": "textures/particle/orange_poplar_leaves_atlas_mers.tga"
+        },
+        {
+            "path": "textures/particle/red_poplar_leaves_atlas.png"
+        },
+        {
+            "path": "textures/particle/red_poplar_leaves_atlas.texture_set.json"
+        },
+        {
+            "path": "textures/particle/red_poplar_leaves_atlas_mers.tga"
+        },
+        {
+            "path": "textures/particle/shelf_mushroom_particle.png"
+        },
+        {
+            "path": "textures/particle/shelf_mushroom_particle.texture_set.json"
+        },
+        {
+            "path": "textures/particle/shelf_mushroom_particle_mers.tga"
+        },
+        {
+            "path": "textures/particle/straw_bed_particle.png"
+        },
+        {
+            "path": "textures/particle/straw_bed_particle.texture_set.json"
+        },
+        {
+            "path": "textures/particle/straw_bed_particle_mers.tga"
+        },
+        {
+            "path": "textures/particle/yellow_poplar_leaves_atlas.png"
+        },
+        {
+            "path": "textures/particle/yellow_poplar_leaves_atlas.texture_set.json"
+        },
+        {
+            "path": "textures/particle/yellow_poplar_leaves_atlas_mers.tga"
+        },
+        {
+            "path": "textures/terrain_texture.json"
+        },
+        {
+            "path": "textures/textures_list.json"
+        }
+    ]
+}

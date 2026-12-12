@@ -1,0 +1,478 @@
+{
+    "content": [
+        {
+            "path": "animation_controllers/frostbite.animation_controllers.json"
+        },
+        {
+            "path": "animation_controllers/player.animation_controllers.json"
+        },
+        {
+            "path": "animation_controllers/trident.animation_controllers.json"
+        },
+        {
+            "path": "animations/frostbite.animation.json"
+        },
+        {
+            "path": "animations/player_firstperson.animation.json"
+        },
+        {
+            "path": "atmospherics/ice_caves_atmospherics.json"
+        },
+        {
+            "path": "biomes/ice_caves.client_biome.json"
+        },
+        {
+            "path": "block_culling/icicle_base.culling.json"
+        },
+        {
+            "path": "blocks.json"
+        },
+        {
+            "path": "color_grading/ice_caves_color_grading.json"
+        },
+        {
+            "path": "entity/drowned.entity.json"
+        },
+        {
+            "path": "entity/frostbite.entity.json"
+        },
+        {
+            "path": "entity/ice_ball.entity.json"
+        },
+        {
+            "path": "entity/lingering_potion.entity.json"
+        },
+        {
+            "path": "entity/player.entity.json"
+        },
+        {
+            "path": "entity/splash_potion.entity.json"
+        },
+        {
+            "path": "fogs/ice_caves_fog_setting.json"
+        },
+        {
+            "path": "lighting/ice_caves_lighting.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "models/blocks/icicle_base.geo.json"
+        },
+        {
+            "path": "models/entity/frostbite.geo.json"
+        },
+        {
+            "path": "particles/freezing_ambient.json"
+        },
+        {
+            "path": "particles/freezing_emitter.json"
+        },
+        {
+            "path": "render_controllers/frostbite.render_controllers.json"
+        },
+        {
+            "path": "render_controllers/lingering_potion.render_controllers.json"
+        },
+        {
+            "path": "render_controllers/player.render_controllers.json"
+        },
+        {
+            "path": "render_controllers/splash_potion.render_controllers.json"
+        },
+        {
+            "path": "sounds.json"
+        },
+        {
+            "path": "sounds/sound_definitions.json"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_0.png"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_0.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_0_mers.tga"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_1.png"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_1.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_1_mers.tga"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_2.png"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_2.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_2_mers.tga"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_3.png"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_3.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/brittle_ice_3_mers.tga"
+        },
+        {
+            "path": "textures/blocks/calcite_pillar_side.png"
+        },
+        {
+            "path": "textures/blocks/calcite_pillar_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/calcite_pillar_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/calcite_pillar_top.png"
+        },
+        {
+            "path": "textures/blocks/calcite_pillar_top.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/calcite_pillar_top_mers.tga"
+        },
+        {
+            "path": "textures/blocks/chiseled_packed_ice.png"
+        },
+        {
+            "path": "textures/blocks/chiseled_packed_ice.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/chiseled_packed_ice_mers.tga"
+        },
+        {
+            "path": "textures/blocks/chiseled_soulshale.png"
+        },
+        {
+            "path": "textures/blocks/chiseled_soulshale.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/chiseled_soulshale_mers.tga"
+        },
+        {
+            "path": "textures/blocks/ice_crystal.png"
+        },
+        {
+            "path": "textures/blocks/ice_crystal.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/ice_crystal_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_base.png"
+        },
+        {
+            "path": "textures/blocks/icicle_base.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_base_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_frustrum.png"
+        },
+        {
+            "path": "textures/blocks/icicle_frustrum.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_frustrum_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_middle.png"
+        },
+        {
+            "path": "textures/blocks/icicle_middle.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_middle_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_side.png"
+        },
+        {
+            "path": "textures/blocks/icicle_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_tip.png"
+        },
+        {
+            "path": "textures/blocks/icicle_tip.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_tip_merge.png"
+        },
+        {
+            "path": "textures/blocks/icicle_tip_merge.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_tip_merge_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_tip_mers.tga"
+        },
+        {
+            "path": "textures/blocks/icicle_top.png"
+        },
+        {
+            "path": "textures/blocks/icicle_top.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/icicle_top_mers.tga"
+        },
+        {
+            "path": "textures/blocks/jukebox_bottom.png"
+        },
+        {
+            "path": "textures/blocks/jukebox_bottom.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/jukebox_bottom_mers.tga"
+        },
+        {
+            "path": "textures/blocks/jukebox_side.png"
+        },
+        {
+            "path": "textures/blocks/jukebox_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/jukebox_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/jukebox_top.png"
+        },
+        {
+            "path": "textures/blocks/jukebox_top.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/jukebox_top_mers.tga"
+        },
+        {
+            "path": "textures/blocks/packed_ice_bricks.png"
+        },
+        {
+            "path": "textures/blocks/packed_ice_bricks.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/packed_ice_bricks_mers.tga"
+        },
+        {
+            "path": "textures/blocks/polished_calcite.png"
+        },
+        {
+            "path": "textures/blocks/polished_calcite.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_bricks.png"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_bricks.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_bricks_mers.tga"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_mers.tga"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_slab_side.png"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_slab_side.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/polished_calcite_slab_side_mers.tga"
+        },
+        {
+            "path": "textures/blocks/snow_bricks.png"
+        },
+        {
+            "path": "textures/blocks/snow_bricks.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/snow_bricks_mers.tga"
+        },
+        {
+            "path": "textures/entity/frostbite/frostbite.png"
+        },
+        {
+            "path": "textures/entity/frostbite/frostbite.texture_set.json"
+        },
+        {
+            "path": "textures/entity/frostbite/frostbite_baby.png"
+        },
+        {
+            "path": "textures/entity/frostbite/frostbite_baby.texture_set.json"
+        },
+        {
+            "path": "textures/entity/frostbite/frostbite_baby_mers.tga"
+        },
+        {
+            "path": "textures/entity/frostbite/frostbite_mers.tga"
+        },
+        {
+            "path": "textures/item_texture.json"
+        },
+        {
+            "path": "textures/items/chiseled_packed_ice.png"
+        },
+        {
+            "path": "textures/items/chiseled_packed_ice.texture_set.json"
+        },
+        {
+            "path": "textures/items/chiseled_packed_ice_mers.tga"
+        },
+        {
+            "path": "textures/items/chiseled_soulshale.png"
+        },
+        {
+            "path": "textures/items/chiseled_soulshale.texture_set.json"
+        },
+        {
+            "path": "textures/items/chiseled_soulshale_mers.tga"
+        },
+        {
+            "path": "textures/items/ice_ball.png"
+        },
+        {
+            "path": "textures/items/ice_ball.texture_set.json"
+        },
+        {
+            "path": "textures/items/ice_ball_mers.tga"
+        },
+        {
+            "path": "textures/items/ice_crystal.png"
+        },
+        {
+            "path": "textures/items/ice_crystal.texture_set.json"
+        },
+        {
+            "path": "textures/items/ice_crystal_mers.tga"
+        },
+        {
+            "path": "textures/items/icicle.png"
+        },
+        {
+            "path": "textures/items/icicle.texture_set.json"
+        },
+        {
+            "path": "textures/items/icicle_mers.tga"
+        },
+        {
+            "path": "textures/items/music_disc_flurry.png"
+        },
+        {
+            "path": "textures/items/music_disc_flurry.texture_set.json"
+        },
+        {
+            "path": "textures/items/music_disc_flurry_mers.tga"
+        },
+        {
+            "path": "textures/items/packed_ice_bricks.png"
+        },
+        {
+            "path": "textures/items/packed_ice_bricks.texture_set.json"
+        },
+        {
+            "path": "textures/items/packed_ice_bricks_mers.tga"
+        },
+        {
+            "path": "textures/items/polished_calcite_bricks.png"
+        },
+        {
+            "path": "textures/items/polished_calcite_bricks.texture_set.json"
+        },
+        {
+            "path": "textures/items/polished_calcite_bricks_mers.tga"
+        },
+        {
+            "path": "textures/items/polished_calcite_slab_side.png"
+        },
+        {
+            "path": "textures/items/polished_calcite_slab_side.texture_set.json"
+        },
+        {
+            "path": "textures/items/polished_calcite_slab_side_mers.tga"
+        },
+        {
+            "path": "textures/items/potion_bottle_freezing.png"
+        },
+        {
+            "path": "textures/items/potion_bottle_freezing.texture_set.json"
+        },
+        {
+            "path": "textures/items/potion_bottle_freezing_mers.tga"
+        },
+        {
+            "path": "textures/items/potion_bottle_lingering_freezing.png"
+        },
+        {
+            "path": "textures/items/potion_bottle_lingering_freezing.texture_set.json"
+        },
+        {
+            "path": "textures/items/potion_bottle_lingering_freezing_mers.tga"
+        },
+        {
+            "path": "textures/items/potion_bottle_splash_freezing.png"
+        },
+        {
+            "path": "textures/items/potion_bottle_splash_freezing.texture_set.json"
+        },
+        {
+            "path": "textures/items/potion_bottle_splash_freezing_mers.tga"
+        },
+        {
+            "path": "textures/items/snow_bricks.png"
+        },
+        {
+            "path": "textures/items/snow_bricks.texture_set.json"
+        },
+        {
+            "path": "textures/items/snow_bricks_mers.tga"
+        },
+        {
+            "path": "textures/items/spawn_eggs/spawn_egg_frostbite.png"
+        },
+        {
+            "path": "textures/items/spawn_eggs/spawn_egg_frostbite.texture_set.json"
+        },
+        {
+            "path": "textures/items/spawn_eggs/spawn_egg_frostbite_mers.tga"
+        },
+        {
+            "path": "textures/items/tipped_arrow_freezing.png"
+        },
+        {
+            "path": "textures/items/tipped_arrow_freezing.texture_set.json"
+        },
+        {
+            "path": "textures/items/tipped_arrow_freezing_mers.tga"
+        },
+        {
+            "path": "textures/particle/freezing.png"
+        },
+        {
+            "path": "textures/particle/freezing.texture_set.json"
+        },
+        {
+            "path": "textures/particle/freezing_mers.tga"
+        },
+        {
+            "path": "textures/terrain_texture.json"
+        },
+        {
+            "path": "textures/textures_list.json"
+        }
+    ]
+}

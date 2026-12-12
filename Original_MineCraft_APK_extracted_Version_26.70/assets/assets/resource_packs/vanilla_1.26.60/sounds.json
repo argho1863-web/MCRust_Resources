@@ -1,0 +1,467 @@
+{
+  "block_sounds": {
+    "painting": {
+      "events": {
+        "break": {
+          "sound": "block.painting.break",
+          "pitch": 0.6
+        },
+        "place": {
+          "sound": "block.painting.place",
+          "pitch": 0.5
+        }
+      }
+    },
+    "normal": {
+      "events": {
+        "button.click_on": {
+          "sound": "random.stone_click",
+          "pitch": 0.6
+        },
+        "button.click_off": {
+          "sound": "random.stone_click",
+          "pitch": 0.5
+        }
+      }
+    },
+    "iron": {
+      "events": {
+        "button.click_on": {
+          "sound": "random.stone_click",
+          "pitch": 0.6
+        },
+        "button.click_off": {
+          "sound": "random.stone_click",
+          "pitch": 0.5
+        }
+      }
+    },
+    "metal": {
+      "events": {
+        "button.click_on": {
+          "sound": "random.stone_click",
+          "pitch": 0.6
+        },
+        "button.click_off": {
+          "sound": "random.stone_click",
+          "pitch": 0.5
+        }
+      }
+    },
+    "slime": {
+      "events": {
+        "break": {
+          "sound": "break.slime",
+          "volume": 1.0,
+          "pitch": [
+            0.8,
+            1.0
+          ]
+        },
+        "place": {
+          "sound": "place.slime",
+          "volume": 1.0,
+          "pitch": [
+            0.8,
+            1.0
+          ]
+        }
+      }
+    },
+    "dispenser": {
+      "base": "normal",
+      "events": {
+        "block.click": {
+          "sound": "block.dispenser.click",
+          "pitch": 1.0
+        },
+        "block.click.fail": {
+          "sound": "block.dispenser.fail",
+          "pitch": 1.2
+        }
+      }
+    },
+    "tripwire_hook": {
+      "base": "normal",
+      "events": {
+        "power.on": {
+          "sound": "block.tripwire.click",
+          "volume": 0.4,
+          "pitch": 0.6
+        },
+        "power.off": {
+          "sound": "block.tripwire.click",
+          "volume": 0.4,
+          "pitch": 0.5
+        }
+      }
+    },
+    "comparator": {
+      "events": {
+        "power.on": {
+          "sound": "block.comparator.click",
+          "pitch": 0.5
+        },
+        "power.off": {
+          "sound": "block.comparator.click",
+          "pitch": 0.55
+        }
+      }
+    }
+  },
+  "entity_sounds": {
+    "entities": {
+      "snowball": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.snowball.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "egg": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.egg.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "ender_pearl": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.ender_pearl.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "splash_potion": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.potion.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "xp_bottle": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.potion.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "lingering_potion": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.potion.throw",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "eye_of_ender_signal": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.ender_eye.launch",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "ice_bomb": {
+        "events": {
+          "throw": {
+            "sound": "entity.snowball.throw",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "player": {
+        "events": {
+          "swim": {
+            "sound": "entity.generic.splash",
+            "pitch": [
+              0.6,
+              1.4
+            ]
+          },
+          "throw": {
+            "sound": "entity.ender_eye.launch",
+            "volume": 0.5,
+            "pitch": [
+              0.33,
+              0.5
+            ]
+          }
+        }
+      },
+      "fishing_hook": {
+        "events": {
+          "throw": {
+            "sound": "entity.fishing_bobber.throw",
+            "volume": 0.5,
+            "pitch": [0.33, 0.5]
+          }
+        }
+      },
+      "creeper": {
+        "events": {
+          "fuse": {
+            "sound": "mob.creeper.fuse",
+            "volume": 1.0,
+            "pitch": 0.5
+          }
+        }
+      },
+      "cod": {
+        "events": {
+          "death": {
+            "sound": "mob.cod.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.cod.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.cod.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.cod.hurt",
+            "volume": 1.0
+        }
+      }
+    },
+    "elder_guardian": {
+        "events": {
+          "death": {
+            "sound": "mob.elderguardian.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.elderguardian.hit",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.elderguardian.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      },
+      "salmon": {
+        "events": {
+          "death": {
+            "sound": "mob.salmon.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.salmon.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.salmon.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.salmon.hurt",
+            "volume": 1.0
+        }
+      }
+    },
+      "tropicalfish": {
+        "events": {
+          "death": {
+            "sound": "mob.tropical_fish.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.tropical_fish.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.tropical_fish.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.tropical_fish.hurt",
+            "volume": 1.0
+        }
+      }
+    },
+      "tadpole": {
+        "events": {
+          "death": {
+            "sound": "mob.tadpole.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.tadpole.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.tadpole.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.tadpole.hurt",
+            "volume": 1.0
+        }
+      }
+    },
+      "pufferfish": {
+        "events": {
+          "death": {
+            "sound": "mob.puffer_fish.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.puffer_fish.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "flop": {
+            "sound": "mob.puffer_fish.flop",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt.in.water": {
+            "sound": "mob.puffer_fish.hurt",
+            "volume": 1.0
+        }
+      }
+    },
+    "donkey": {
+      "events": {
+        "jump": {
+          "sound": "mob.horse.donkey.jump",
+          "volume": 1.0,
+            "pitch": 1.0
+         }
+      }
+    },
+    "mule": {
+        "events": {
+          "ambient": {
+            "sound": "mob.horse.mule.idle",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "death": {
+            "sound": "mob.horse.mule.death",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "hurt": {
+            "sound": "mob.horse.mule.hurt",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "jump": {
+            "sound": "mob.horse.mule.jump",
+            "volume": 1.0,
+            "pitch": 1.0
+          },
+          "mad": {
+            "sound": "mob.horse.mule.angry",
+            "volume": 1.0,
+            "pitch": 1.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "xboxOneS": {
+    "tiers": {
+      "Xbox_One": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "medium",
+            "default_deferred_distance": 10,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "medium",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "high",
+            "shadows": "ultra",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "high",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ]
+    },
+    "block_light_config": {
+      "file": "block_light_configuration.xboxOneS.json"
+    },
+    "reflection_config": {
+      "file": "reflection_configuration.xboxOneS.json"
+    },
+    "render_distance_config": {
+      "file": "render_distance_configuration.xboxOneS.json"
+    },
+    "shadow_config": {
+      "file": "shadow_configuration.xboxOneS.json"
+    },
+    "volumetric_fog_config": {
+      "file": "volumetric_fog_configuration.xboxOneS.json"
+    }
+  }
+}

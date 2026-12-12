@@ -1,0 +1,55 @@
+{
+    "content": [
+        {
+            "path": "animation_controllers/cat.animation_controllers.json"
+        },
+        {
+            "path": "animation_controllers/sheep.animation_controllers.json"
+        },
+        {
+            "path": "animations/cat.animation.json"
+        },
+        {
+            "path": "animations/sheep.animation.json"
+        },
+        {
+            "path": "blocks.json"
+        },
+        {
+            "path": "entity/cat.entity.json"
+        },
+        {
+            "path": "entity/sheep.entity.json"
+        },
+        {
+            "path": "manifest.json"
+        },
+        {
+            "path": "models/entity/drowned.geo.json"
+        },
+        {
+            "path": "sounds.json"
+        },
+        {
+            "path": "sounds/sound_definitions.json"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_large.png"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_large.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_large_mers.tga"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_small.png"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_small.texture_set.json"
+        },
+        {
+            "path": "textures/blocks/shelf_mushroom_small_mers.tga"
+        }
+    ]
+}

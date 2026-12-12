@@ -1,0 +1,10 @@
+{
+  "materials": {
+    "version": "1.0.0",
+    "editor_annotation_text:ui_text": {
+      "+states": [
+        "DisableCulling"
+      ]
+    }
+  }
+}

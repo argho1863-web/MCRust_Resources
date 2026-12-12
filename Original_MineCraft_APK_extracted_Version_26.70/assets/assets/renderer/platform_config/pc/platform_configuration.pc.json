@@ -1,0 +1,181 @@
+{
+  "pc": {
+    "tiers": {
+      "1": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "low",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "low",
+            "shadows": "low",
+            "target_resolution": "720p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "low",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_resolution": "720p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "2": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "low",
+            "default_deferred_distance": 12,
+            "block_lights": "low",
+            "reflections": "low",
+            "shadows": "low",
+            "target_resolution": "1440p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "low",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "medium",
+            "default_deferred_distance": 24,
+            "block_lights": "low",
+            "reflections": "medium",
+            "shadows": "medium",
+            "target_resolution": "1440p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "3": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 20,
+            "block_lights": "low",
+            "reflections": "high",
+            "shadows": "ultra",
+            "target_resolution": "1440p",
+            "upscaling_mode": "bilinear",
+            "volumetric_fog": "medium",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 24,
+            "block_lights": "low",
+            "reflections": "ultra",
+            "shadows": "ultra",
+            "target_resolution": "1440p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "high",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "4": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "high",
+            "default_deferred_distance": 20,
+            "block_lights": "low",
+            "reflections": "high",
+            "shadows": "high",
+            "target_resolution": "1080p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "high",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 24,
+            "block_lights": "low",
+            "reflections": "ultra",
+            "shadows": "ultra",
+            "target_resolution": "1440p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "ultra",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ],
+      "5": [
+        {
+          "name": "Performance",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 20,
+            "block_lights": "low",
+            "reflections": "ultra",
+            "shadows": "ultra",
+            "target_resolution": "1440p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "ultra",
+            "lighting_mixed_res_enabled": false
+          }
+        },
+        {
+          "name": "Quality",
+          "lods": {
+            "bloom": true,
+            "clouds": "ultra",
+            "default_deferred_distance": 24,
+            "block_lights": "low",
+            "reflections": "ultra",
+            "shadows": "ultra",
+            "target_resolution": "2160p",
+            "upscaling_mode": "taau",
+            "volumetric_fog": "ultra",
+            "lighting_mixed_res_enabled": false
+          }
+        }
+      ]
+    },
+    "shadow_config": {
+      "file": "shadow_configuration.pc.json"
+    },
+    "volumetric_fog_config": {
+      "file": "volumetric_fog_configuration.pc.json"
+    },
+    "block_light_config": {
+      "file": "block_light_configuration.pc.json"
+    },
+    "reflection_config": {
+      "file": "reflection_configuration.pc.json"
+    },
+    "render_distance_config": {
+      "file":  "render_distance_configuration.pc.json"
+    }
+  }
+}
